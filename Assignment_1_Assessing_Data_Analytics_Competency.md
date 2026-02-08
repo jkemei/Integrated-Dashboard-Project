@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document presents a reflective and evidence-based assessment of my competency in **Data Analytics** as developed through the MS-CISBA curriculum. It is intended to serve as part of my professional portfolio and as foundational material for the Capstone project. The assessment expands on earlier work (Assignments 0 and 1) and provides concrete examples, supporting artifacts, and an integrative perspective that connects Data Analytics with the other curricular areas: **Data Management**, **Software Systems**, and **Networking and Cybersecurity**.
+This document presents part of my professional experience and as foundational material for the Capstone project. The assessment expands on earlier work (Assignments 0) and provides concrete examples, supporting artifacts, and an integrative perspective that connects Data Analytics with the other curricular areas: **Data Management**, **Software Systems**, and **Networking and Cybersecurity**.
 
 The analysis is organized around the following guiding prompts:
 
@@ -143,8 +143,5 @@ My prior academic and practical experiences have emphasized structured problem-s
 
 **Data Analytics serves as the connective tissue of the MS-CISBA curriculum, transforming managed data, enabled by software systems and protected by secure networks, into actionable knowledge that drives organizational value.**
 
----
-
-## Conclusion
 
 This assessment demonstrates my current preparedness in Data Analytics, supported by evidence, reflection, and integration with the broader curriculum. It establishes a clear foundation for my portfolio, informs the direction of my Capstone project, and highlights both my strengths and future development goals within the program.
