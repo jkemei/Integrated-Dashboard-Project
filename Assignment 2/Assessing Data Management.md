@@ -14,14 +14,13 @@ governed, and scalable information ecosystems.
 
 This assessment evaluates my preparedness in Data Management through:
 
--   Competencies where I am most confident\
--   Areas where I am less proficient\
--   Knowledge gaps and emerging awareness\
--   Supporting evidence from coursework and applied practice\
+-   Competencies where I am most confident
+-   Areas where I am less proficient
+-   Knowledge gaps and emerging awareness
+-   Supporting evidence from coursework and applied practice
 -   Integration readiness for portfolio and capstone development
 
-This document serves as both a reflective appraisal and a portfolio
-artifact demonstrating applied capability.
+This document serves as both a reflective appraisal and a portfolio assertion demonstrating applied capability.
 
 ------------------------------------------------------------------------
 
@@ -32,22 +31,21 @@ artifact demonstrating applied capability.
 I am confident in designing and querying structured relational datasets.
 My competencies include:
 
--   Writing multi-table joins\
--   Aggregating and grouping data\
--   Filtering and subqueries\
--   Structuring analysis-ready datasets\
+-   Writing multi-table joins
+-   Aggregating and grouping data
+-   Filtering and subqueries
+-   Structuring analysis-ready datasets
 -   Understanding relational data dependencies
 
-**Relevant Coursework & Practice:** - Intermediate SQL\
-- Joining Data in SQL\
+**Relevant Coursework & Practice:** - Intermediate SQL
+- Joining Data in SQL
 - Data Manipulation with Pandas (data preparation alignment)
 
 **Evidence:** - SQL scripts demonstrating multi-table joins and
-aggregation queries\
+aggregation queries
 - Analytical notebooks integrating SQL outputs into Python workflows
 
-This competency ensures I can retrieve and structure data accurately for
-downstream analytics and reporting.
+This competency ensures I can retrieve and structure data accurately for analytics and reporting.
 
 ------------------------------------------------------------------------
 
@@ -55,18 +53,18 @@ downstream analytics and reporting.
 
 Data integrity begins with structured preparation. I am proficient in:
 
--   Handling missing values\
--   Normalizing datasets\
--   Transforming raw data into structured formats\
--   Ensuring consistency across merged datasets\
+-   Handling missing values
+-   Normalizing datasets
+-   Transforming raw data into structured formats
+-   Ensuring consistency across merged datasets
 -   Writing reusable transformation functions
 
-**Relevant Coursework:** - Data Manipulation with Pandas\
-- Writing Efficient Python Code\
+**Relevant Coursework:** - Data Manipulation with Pandas
+- Writing Efficient Python Code
 - Writing Functions in Python
 
-**Evidence:** - Jupyter notebooks demonstrating data pipelines\
-- Structured cleaning workflows used in time series projects
+**Evidence:**
+- Structured cleaning workflows used in time series projects (Datacamp) - Certificate attached
 
 This skill strengthens both analytics reliability and governance
 compliance.
@@ -79,12 +77,12 @@ Time-based data requires structured indexing and transformation.
 
 I am confident in:
 
--   Datetime indexing\
--   Resampling data\
--   Rolling window transformations\
+-   Datetime indexing
+-   Resampling data
+-   Rolling window transformations
 -   Managing time-based aggregations
 
-**Relevant Coursework:** - Manipulating Time Series Data in Python\
+**Relevant Coursework:** - Manipulating Time Series Data in Python
 - Time Series Analysis in Python
 
 This strengthens my ability to manage operational, financial, and
@@ -97,15 +95,15 @@ risk-oriented data streams.
 While visualization is analytical, effective dashboards require
 structured backend data preparation.
 
-**Relevant Coursework:** - Introduction to Tableau\
-- Connecting Data in Tableau\
-- Analyzing Data in Tableau\
+**Relevant Coursework:** - Introduction to Tableau
+- Connecting Data in Tableau
+- Analyzing Data in Tableau
 - Creating Dashboards in Tableau
 
 I developed competency in:
 
--   Connecting multiple structured data sources\
--   Preparing data models for dashboard integration\
+-   Connecting multiple structured data sources
+-   Preparing data models for dashboard integration
 -   Designing structured KPI outputs
 
 ------------------------------------------------------------------------
@@ -114,15 +112,15 @@ I developed competency in:
 
 Sustainable data systems require structured code and disciplined design.
 
-**Relevant Coursework:** - Software Engineering Principles in Python\
-- Introduction to Object-Oriented Programming in Python\
+**Relevant Coursework:** - Software Engineering Principles in Python
+- Introduction to Object-Oriented Programming in Python
 - Introduction to Testing in Python
 
 Skills gained:
 
--   Modular pipeline design\
--   Reusable data classes\
--   Code maintainability\
+-   Modular pipeline design
+-   Reusable data classes
+-   Code maintainability
 -   Basic testing validation
 
 This strengthens long-term scalability and system integrity.
@@ -134,10 +132,10 @@ This strengthens long-term scalability and system integrity.
 Despite strong foundational skills, I recognize developmental gaps:
 
 1.  Advanced database administration (index optimization, performance
-    tuning)\
-2.  Cloud-native data platforms (AWS RDS, Azure SQL, BigQuery)\
-3.  Distributed data systems (Hadoop, Spark)\
-4.  Enterprise-level Master Data Management (MDM) frameworks\
+    tuning)
+2.  Cloud-native data platforms (AWS RDS, Azure SQL, BigQuery)
+3.  Distributed data systems (Hadoop, Spark)
+4.  Enterprise-level Master Data Management (MDM) frameworks
 5.  Formal data governance frameworks and compliance architecture
 
 My exposure has been academic and applied, but not yet enterprise-scale.
@@ -148,10 +146,10 @@ My exposure has been academic and applied, but not yet enterprise-scale.
 
 Emerging areas of growth include:
 
--   Data architecture strategy design\
--   Metadata management systems\
--   Data cataloging tools\
--   Regulatory compliance implementation (HIPAA, GDPR)\
+-   Data architecture strategy design
+-   Metadata management systems
+-   Data cataloging tools
+-   Regulatory compliance implementation (HIPAA, GDPR)
 -   Real-time data streaming architecture
 
 Developing these areas would elevate my capability from structured
@@ -163,17 +161,17 @@ practitioner to enterprise-level data strategist.
 
 The following artifacts demonstrate applied competency:
 
--   SQL files showing joins, aggregations, and structured queries\
--   Jupyter notebooks demonstrating cleaning pipelines\
--   Time series data transformation workflows\
--   Tableau dashboards with connected data sources\
+-   SQL files showing joins, aggregations, and structured queries
+-   Jupyter notebooks demonstrating cleaning pipelines
+-   Time series data transformation workflows
+-   Tableau dashboards with connected data sources
 -   DataCamp certificates for SQL, Pandas, and data-focused coursework
 
 Sources consulted during development:
 
--   Python documentation (Pandas, datetime handling)\
--   SQL documentation\
--   DataCamp structured learning materials\
+-   Python documentation (Pandas, datetime handling)
+-   SQL documentation
+-   DataCamp structured learning materials
 -   Tableau interface documentation
 
 These resources reflect intentional skill development and applied
@@ -185,10 +183,10 @@ learning.
 
 I am prepared to:
 
--   Retrieve and structure relational data\
--   Design clean data transformation pipelines\
--   Prepare datasets for analytics and dashboards\
--   Apply structured coding principles to data workflows\
+-   Retrieve and structure relational data
+-   Design clean data transformation pipelines
+-   Prepare datasets for analytics and dashboards
+-   Apply structured coding principles to data workflows
 -   Integrate SQL and Python for unified data operations
 
 My strength lies in structured thinking, data organization, and ensuring
@@ -202,8 +200,8 @@ analytical reliability through disciplined preparation.
 
 Data Management integrates directly with:
 
--   Data Analytics (provides structured inputs)\
--   Software Systems (forms application backend infrastructure)\
+-   Data Analytics (provides structured inputs)
+-   Software Systems (forms application backend infrastructure)
 -   Networking & Cybersecurity (requires secure access and governance
     controls)
 
@@ -224,21 +222,6 @@ function reliably.
   Networking &       Secure access, encryption, and governance protect
   Cybersecurity      data assets
   -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
-### Integration with Prior Work
-
-Given my background in information risk, Data Management strengthens:
-
--   Audit traceability\
--   Risk monitoring datasets\
--   Compliance reporting structures\
--   Data integrity validation
-
-This alignment enhances the practical relevance of my technical
-competencies.
-
 ------------------------------------------------------------------------
 
 ## Integrative Statement
