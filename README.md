@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Integrated Data Analytics and Security Monitoring Dashboard
 
 A comprehensive, professional-grade dashboard built with Python, Streamlit, and SQLite for real-time data analytics and security event monitoring.
@@ -324,3 +325,7 @@ Future enhancements planned:
 **Last Updated**: May 2024  
 **Version**: 1.0.0  
 **Status**: Production Ready
+=======
+# CIDM-6395-Eric-Ocansey
+CIDM-6395-Eric Ocansey
+>>>>>>> 64d80e8f58570b189f3e27ea21ad6cf9a3797ef9
