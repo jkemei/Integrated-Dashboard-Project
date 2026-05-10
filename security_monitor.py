@@ -1,3 +1,329 @@
+"""Security monitoring helpers
+
+Provides simple, reusable detection logic for failed login spikes, suspicious
+IP identification, abnormal login hours, repeated failed attempts, alert
+generation and a basic risk scoring system.
+
+Designed to operate on pandas DataFrames (e.g. loaded from data/security_logs.csv)
+and return DataFrames/dicts suitable for Streamlit visualization.
+"""
+from typing import Optional, Dict, Any, List
+import pandas as pd
+import numpy as np
+import datetime as dt
+
+
+def load_security_logs(source: Optional[str] = None, df: Optional[pd.DataFrame] = None,
+                       timestamp_cols: Optional[List[str]] = None) -> pd.DataFrame:
+    """Load security logs from CSV or accept an existing DataFrame.
+
+    Ensures `timestamp` column exists and is parsed as datetime.
+    """
+    if timestamp_cols is None:
+        timestamp_cols = ["timestamp", "time", "date"]
+
+    if df is None and source is None:
+        raise ValueError("Either 'source' or 'df' must be provided")
+
+    try:
+        if df is None:
+            df = pd.read_csv(source, low_memory=False)
+        else:
+            df = df.copy()
+
+        # Parse timestamp
+        ts_col = None
+        for c in timestamp_cols:
+            if c in df.columns:
+                ts_col = c
+                break
+        if ts_col is None:
+            raise KeyError("No timestamp column found in security logs")
+
+        df['timestamp'] = pd.to_datetime(df[ts_col], errors='coerce')
+        df = df.sort_values('timestamp').reset_index(drop=True)
+
+        # Normalize common fields
+        if 'login_status' not in df.columns and 'event_type' in df.columns:
+            # infer login_status from event_type
+            df['login_status'] = df['event_type'].apply(lambda x: 'failure' if str(x).lower() in ('auth_failure','brute_force_attempt') else 'success')
+
+        # Ensure failed_attempts numeric
+        if 'failed_attempts' in df.columns:
+            df['failed_attempts'] = pd.to_numeric(df['failed_attempts'], errors='coerce').fillna(0).astype(int)
+        else:
+            df['failed_attempts'] = 0
+
+        return df
+    except FileNotFoundError:
+        raise
+    except Exception as e:
+        raise RuntimeError(f"Failed to load security logs: {e}")
+
+
+def detect_failed_login_spikes(df: pd.DataFrame, window: str = '1H', threshold_multiplier: float = 3.0) -> pd.DataFrame:
+    """Detect time windows with spikes in failed login counts.
+
+    Returns a DataFrame indexed by window start with columns: failed_count, mean, std, is_spike
+    """
+    if df.empty:
+        return pd.DataFrame()
+
+    try:
+        failures = df[df['login_status'].astype(str).str.lower() == 'failure'].copy()
+        if failures.empty:
+            return pd.DataFrame()
+
+        failures = failures.set_index('timestamp')
+        counts = failures['login_status'].resample(window).count().rename('failed_count')
+
+        # rolling baseline over previous 24 windows
+        rolling_mean = counts.rolling(window=24, min_periods=1).mean().rename('mean')
+        rolling_std = counts.rolling(window=24, min_periods=1).std().fillna(0).rename('std')
+
+        summary = pd.concat([counts, rolling_mean, rolling_std], axis=1).fillna(0)
+        summary['is_spike'] = summary['failed_count'] > (summary['mean'] + threshold_multiplier * summary['std'])
+        summary = summary.reset_index().rename(columns={'timestamp': 'window_start'})
+        return summary
+    except Exception as e:
+        raise RuntimeError(f"Failed to detect login spikes: {e}")
+
+
+def identify_suspicious_ips(df: pd.DataFrame, failed_threshold: int = 10, distinct_users_threshold: int = 3) -> pd.DataFrame:
+    """Identify IPs that show suspicious behavior.
+
+    Flags IPs with many failures and IPs used by many distinct users.
+    Returns DataFrame with ip, failures, distinct_users, suspicious(bool)
+    """
+    if df.empty:
+        return pd.DataFrame()
+
+    try:
+        grp = df.groupby('ip_address').agg(
+            failures=('login_status', lambda s: (s.astype(str).str.lower() == 'failure').sum()),
+            total_events=('login_status', 'count'),
+            distinct_users=('user', lambda s: s.dropna().nunique())
+        ).reset_index()
+
+        grp['suspicious'] = (grp['failures'] >= failed_threshold) | (grp['distinct_users'] >= distinct_users_threshold)
+        grp = grp.sort_values(['failures', 'distinct_users'], ascending=False)
+        return grp
+    except Exception as e:
+        raise RuntimeError(f"Failed to identify suspicious IPs: {e}")
+
+
+def detect_abnormal_login_hours(df: pd.DataFrame, night_start: int = 0, night_end: int = 6, threshold_pct: float = 0.3) -> pd.DataFrame:
+    """Detect users or IPs with an unusual fraction of logins during night hours.
+
+    Returns DataFrame of subjects (user or ip) and pct_night, flagging those above threshold_pct.
+    """
+    if df.empty:
+        return pd.DataFrame()
+
+    try:
+        df = df.copy()
+        df['hour'] = df['timestamp'].dt.hour
+        df['is_night'] = df['hour'].apply(lambda h: 1 if (night_start <= h < 24 and h >= night_start) or (0 <= h < night_end) else 0)
+
+        # by user
+        by_user = df.groupby('user').agg(total=('timestamp', 'count'), night=('is_night', 'sum')).reset_index()
+        by_user['pct_night'] = by_user['night'] / by_user['total']
+        by_user['abnormal'] = by_user['pct_night'] >= threshold_pct
+
+        # by ip
+        by_ip = df.groupby('ip_address').agg(total=('timestamp', 'count'), night=('is_night', 'sum')).reset_index()
+        by_ip['pct_night'] = by_ip['night'] / by_ip['total']
+        by_ip['abnormal'] = by_ip['pct_night'] >= threshold_pct
+
+        return {'by_user': by_user.sort_values('pct_night', ascending=False), 'by_ip': by_ip.sort_values('pct_night', ascending=False)}
+    except Exception as e:
+        raise RuntimeError(f"Failed to detect abnormal login hours: {e}")
+
+
+def identify_repeated_failed_attempts(df: pd.DataFrame, window_minutes: int = 30, attempt_threshold: int = 5) -> pd.DataFrame:
+    """Identify users or IPs with repeated failed attempts within a short window.
+
+    Returns DataFrame of candidate sequences with start_time, end_time, subject (user/ip), attempts, ip, user
+    """
+    if df.empty:
+        return pd.DataFrame()
+
+    try:
+        failures = df[df['login_status'].astype(str).str.lower() == 'failure'].copy()
+        if failures.empty:
+            return pd.DataFrame()
+
+        results = []
+        window = pd.Timedelta(minutes=window_minutes)
+
+        # check per user
+        for subject_col in ('user', 'ip_address'):
+            grouped = failures.groupby(subject_col)
+            for subject, g in grouped:
+                times = g['timestamp'].sort_values().reset_index(drop=True)
+                if len(times) < attempt_threshold:
+                    continue
+                # sliding window count
+                i = 0
+                j = 0
+                n = len(times)
+                while i < n:
+                    while j < n and (times.iloc[j] - times.iloc[i]) <= window:
+                        j += 1
+                    count = j - i
+                    if count >= attempt_threshold:
+                        results.append({
+                            'subject_type': subject_col,
+                            'subject': subject,
+                            'start_time': times.iloc[i],
+                            'end_time': times.iloc[j-1],
+                            'attempts': int(count)
+                        })
+                    i += 1
+
+        return pd.DataFrame(results).drop_duplicates().sort_values('attempts', ascending=False)
+    except Exception as e:
+        raise RuntimeError(f"Failed to identify repeated failed attempts: {e}")
+
+
+def compute_risk_score(ip_row: Dict[str, Any], spike_flag: bool = False, abnormal_hours: bool = False) -> float:
+    """Compute a simple risk score (0-100) for an IP or user.
+
+    ip_row should include keys: failures, distinct_users, total_events
+    We use weighted heuristics.
+    """
+    try:
+        failures = int(ip_row.get('failures', 0))
+        distinct = int(ip_row.get('distinct_users', 0))
+        total = int(ip_row.get('total_events', 0)) if ip_row.get('total_events', 0) else 1
+
+        score = 0.0
+        # failures weight
+        score += min(50, failures * 2)
+        # distinct users weight
+        score += min(20, distinct * 5)
+        # event density
+        density = failures / total
+        score += min(20, density * 100)
+        # spike and abnormal hours bonuses
+        if spike_flag:
+            score += 15
+        if abnormal_hours:
+            score += 10
+
+        return float(min(100.0, score))
+    except Exception:
+        return 0.0
+
+
+def generate_alerts(df: pd.DataFrame,
+                    spike_window: str = '1H',
+                    failure_threshold: int = 10,
+                    repeated_window_minutes: int = 30,
+                    repeated_attempts: int = 5) -> pd.DataFrame:
+    """Generate alert rows combining multiple detectors and risk scoring.
+
+    Returns DataFrame with timestamp, alert_type, ip_address, user, score, message, details
+    """
+    if df.empty:
+        return pd.DataFrame()
+
+    try:
+        alerts = []
+
+        # spike detection
+        spikes = detect_failed_login_spikes(df, window=spike_window)
+        spike_windows = spikes[spikes['is_spike']]
+
+        for _, row in spike_windows.iterrows():
+            alerts.append({
+                'timestamp': row['window_start'],
+                'alert_type': 'failed_login_spike',
+                'ip_address': None,
+                'user': None,
+                'score': 50 + min(50, int(row['failed_count'])),
+                'message': f"Spike of {int(row['failed_count'])} failed logins in window",
+                'details': row.to_dict()
+            })
+
+        # suspicious IPs
+        suspicious = identify_suspicious_ips(df, failed_threshold=failure_threshold)
+        for _, r in suspicious[suspicious['suspicious']].iterrows():
+            ip = r['ip_address']
+            # check abnormal hours for this ip
+            ab = detect_abnormal_login_hours(df[df['ip_address'] == ip])
+            ip_abnormal = False
+            if isinstance(ab, dict):
+                ip_abnormal = not ab['by_ip'].empty and ab['by_ip'].iloc[0]['abnormal']
+
+            score = compute_risk_score(r.to_dict(), spike_flag=False, abnormal_hours=ip_abnormal)
+            alerts.append({
+                'timestamp': df['timestamp'].max(),
+                'alert_type': 'suspicious_ip',
+                'ip_address': ip,
+                'user': None,
+                'score': score,
+                'message': f"Suspicious IP {ip}: {int(r['failures'])} failures, {int(r['distinct_users'])} users",
+                'details': r.to_dict()
+            })
+
+        # repeated failed attempts sequences
+        repeats = identify_repeated_failed_attempts(df, window_minutes=repeated_window_minutes, attempt_threshold=repeated_attempts)
+        for _, s in repeats.iterrows():
+            alerts.append({
+                'timestamp': s['start_time'],
+                'alert_type': 'repeated_failed_attempts',
+                'ip_address': s['subject'] if s['subject_type'] == 'ip_address' else None,
+                'user': s['subject'] if s['subject_type'] == 'user' else None,
+                'score': min(100.0, 20 + s['attempts'] * 5),
+                'message': f"{int(s['attempts'])} failed attempts for {s['subject']} between {s['start_time']} and {s['end_time']}",
+                'details': s.to_dict()
+            })
+
+        alerts_df = pd.DataFrame(alerts)
+        if not alerts_df.empty:
+            alerts_df = alerts_df.sort_values('score', ascending=False).reset_index(drop=True)
+
+        return alerts_df
+    except Exception as e:
+        raise RuntimeError(f"Failed to generate alerts: {e}")
+
+
+def prepare_streamlit_outputs(df: pd.DataFrame) -> Dict[str, Any]:
+    """Run detectors and return a dict of DataFrames/results suitable for dashboards.
+
+    Keys: spikes, suspicious_ips, abnormal_hours, repeats, alerts
+    """
+    try:
+        logs = load_security_logs(df=df)
+        spikes = detect_failed_login_spikes(logs)
+        suspicious = identify_suspicious_ips(logs)
+        abnormal = detect_abnormal_login_hours(logs)
+        repeats = identify_repeated_failed_attempts(logs)
+        alerts = generate_alerts(logs)
+
+        return {
+            'logs': logs,
+            'spikes': spikes,
+            'suspicious_ips': suspicious,
+            'abnormal_hours': abnormal,
+            'repeats': repeats,
+            'alerts': alerts
+        }
+    except Exception as e:
+        raise RuntimeError(f"Failed to prepare streamlit outputs: {e}")
+
+
+if __name__ == '__main__':
+    # quick smoke run when executed directly
+    try:
+        df = load_security_logs(source='data/security_logs.csv')
+        out = prepare_streamlit_outputs(df)
+        print('Spikes rows:', len(out['spikes']) if not out['spikes'].empty else 0)
+        print('Suspicious IPs:', len(out['suspicious_ips']))
+        print('Alerts generated:', len(out['alerts']))
+    except Exception as e:
+        print('Smoke test failed:', e)
 """
 Security Monitoring module
 Monitors and manages security events, threats, and system anomalies

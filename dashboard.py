@@ -1,451 +1,399 @@
 """
-Main Streamlit Dashboard Application
-Integrated Data Analytics and Security Monitoring Dashboard
+Professional Streamlit multi-page dashboard
+
+Features:
+- Responsive layout with columns
+- Sidebar navigation for multiple pages
+- Placeholders for KPIs, charts, alerts, and data tables
+- Clean enterprise styling
+
+Run: `streamlit run dashboard.py` or `python -m streamlit run dashboard.py`
 """
 
+from datetime import datetime, timedelta
 import streamlit as st
 import pandas as pd
+import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
-from datetime import datetime, timedelta
-import numpy as np
-from typing import Dict, List
 
-# Import custom modules
-from database import db_manager
-from analytics import analytics
-from security_monitor import security_monitor
-from utils import LoggerFactory, format_timestamp, get_timestamp
-
-# Configure page
-st.set_page_config(
-    page_title="Integrated Analytics & Security Dashboard",
-    page_icon="🛡️",
-    layout="wide",
-    initial_sidebar_state="expanded"
-)
-
-logger = LoggerFactory.get_logger(__name__)
+# Try to import database/analytics modules when available
+try:
+    from database import db_manager
+except Exception:
+    db_manager = None
+try:
+    import analytics as analytics
+except Exception:
+    analytics = None
+try:
+    import security_monitor as secmon
+except Exception:
+    secmon = None
 
 
-# ============================================================================
-# CUSTOM STYLING
-# ============================================================================
-
-def apply_custom_styling():
-    """Apply custom CSS styling to the dashboard"""
-    st.markdown("""
-    <style>
-    .main-header {
-        color: #1f77b4;
-        font-size: 2.5rem;
-        font-weight: bold;
-        margin-bottom: 1rem;
-    }
-    .metric-card {
-        background-color: #f0f2f6;
-        padding: 1.5rem;
-        border-radius: 0.5rem;
-        border-left: 4px solid #1f77b4;
-    }
-    .alert-critical {
-        background-color: #fee;
-        border-left: 4px solid #d32f2f;
-        padding: 1rem;
-        border-radius: 0.5rem;
-    }
-    .alert-warning {
-        background-color: #fff3cd;
-        border-left: 4px solid #ffc107;
-        padding: 1rem;
-        border-radius: 0.5rem;
-    }
-    </style>
-    """, unsafe_allow_html=True)
+# Page configuration
+st.set_page_config(page_title="Integrated Analytics & Security Dashboard",
+                   page_icon="🛡️",
+                   layout="wide",
+                   initial_sidebar_state="expanded")
 
 
-# ============================================================================
-# SIDEBAR CONFIGURATION
-# ============================================================================
-
-def sidebar_config():
-    """Configure sidebar navigation and filters"""
-    with st.sidebar:
-        st.title("🛡️ Dashboard Controls")
-        
-        # Navigation
-        st.header("Navigation")
-        page = st.radio(
-            "Select Page:",
-            ["📊 Overview", "📈 Analytics", "🔒 Security", "🔧 Settings"],
-            key="page_select"
-        )
-        
-        # Filters
-        st.header("Filters")
-        date_range = st.date_input(
-            "Select Date Range:",
-            value=(datetime.now() - timedelta(days=30), datetime.now()),
-            key="date_range"
-        )
-        
-        refresh_rate = st.selectbox(
-            "Auto-Refresh Rate:",
-            ["Disabled", "Every 5 seconds", "Every 30 seconds", "Every 1 minute"],
-            key="refresh_rate"
-        )
-        
-        # Database stats
-        st.header("Database Status")
-        try:
-            stats = db_manager.get_summary_statistics()
-            col1, col2 = st.columns(2)
-            with col1:
-                st.metric("Total Analytics", stats.get('total_analytics', 0))
-            with col2:
-                st.metric("Total Events", stats.get('total_security_events', 0))
-            
-            st.warning(f"🚨 Critical Events: {stats.get('open_critical_events', 0)}")
-        except Exception as e:
-            st.error(f"Error loading database stats: {str(e)}")
-        
-        # About section
-        st.divider()
-        st.markdown("**About This Dashboard**")
-        st.info(
-            "Comprehensive monitoring solution for data analytics and security events. "
-            "Real-time threat detection and performance metrics."
-        )
-    
-    return page, date_range, refresh_rate
-
-
-# ============================================================================
-# DASHBOARD PAGES
-# ============================================================================
-
-def page_overview():
-    """Main overview page with key metrics"""
-    st.markdown('<h1 class="main-header">📊 Dashboard Overview</h1>', unsafe_allow_html=True)
-    
-    # Key Metrics
-    st.subheader("Key Metrics")
-    try:
-        analytics_data = db_manager.get_analytics_data(limit=100)
-        security_events = db_manager.get_security_events(limit=100)
-        
-        col1, col2, col3, col4 = st.columns(4)
-        
-        with col1:
-            st.metric(
-                "📊 Analytics Records",
-                len(analytics_data),
-                delta=f"+{len(analytics_data) % 10}" if len(analytics_data) > 0 else "N/A"
-            )
-        
-        with col2:
-            st.metric(
-                "🔒 Security Events",
-                len(security_events),
-                delta=f"+{len(security_events) % 5}" if len(security_events) > 0 else "N/A"
-            )
-        
-        with col3:
-            critical_count = len(security_events[security_events.get('severity') == 'critical'])
-            st.metric("🚨 Critical Alerts", critical_count)
-        
-        with col4:
-            st.metric("⏱️ Last Update", format_timestamp(datetime.now()))
-        
-        # Charts
-        st.divider()
-        st.subheader("Real-time Analytics")
-        
-        col1, col2 = st.columns(2)
-        
-        with col1:
-            # Sample analytics trend
-            if not analytics_data.empty:
-                fig = px.line(
-                    analytics_data.tail(50),
-                    x='timestamp',
-                    y='metric_value',
-                    title='Analytics Metrics Trend',
-                    labels={'timestamp': 'Time', 'metric_value': 'Value'}
-                )
-                st.plotly_chart(fig, use_container_width=True)
-            else:
-                st.info("No analytics data available yet")
-        
-        with col2:
-            # Event severity distribution
-            if not security_events.empty and 'severity' in security_events.columns:
-                severity_counts = security_events['severity'].value_counts()
-                fig = px.bar(
-                    x=severity_counts.index,
-                    y=severity_counts.values,
-                    title='Security Events by Severity',
-                    labels={'x': 'Severity', 'y': 'Count'},
-                    color=severity_counts.index,
-                    color_discrete_map={
-                        'critical': '#d32f2f',
-                        'high': '#f57c00',
-                        'medium': '#fbc02d',
-                        'low': '#388e3c'
-                    }
-                )
-                st.plotly_chart(fig, use_container_width=True)
-            else:
-                st.info("No security event data available yet")
-    
-    except Exception as e:
-        st.error(f"Error loading overview: {str(e)}")
-        logger.error(f"Overview page error: {str(e)}")
-
-
-def page_analytics():
-    """Analytics and data visualization page"""
-    st.markdown('<h1 class="main-header">📈 Analytics Dashboard</h1>', unsafe_allow_html=True)
-    
-    try:
-        analytics_data = db_manager.get_analytics_data(limit=500)
-        
-        if analytics_data.empty:
-            st.warning("No analytics data available")
-            return
-        
-        # Metrics
-        st.subheader("Data Metrics")
-        metrics = analytics.calculate_metrics(analytics_data)
-        
-        if metrics:
-            col1, col2, col3, col4 = st.columns(4)
-            with col1:
-                st.metric("Total Records", metrics.get('total_records', 0))
-            with col2:
-                st.metric("Mean Value", f"{metrics.get('mean_value', 0):.2f}")
-            with col3:
-                st.metric("Std Deviation", f"{metrics.get('std_deviation', 0):.2f}")
-            with col4:
-                st.metric("Max Value", f"{metrics.get('max_value', 0):.2f}")
-        
-        st.divider()
-        
-        # Visualization tabs
-        tab1, tab2, tab3 = st.tabs(["Time Series", "Distribution", "Statistics"])
-        
-        with tab1:
-            st.subheader("Time Series Analysis")
-            if 'timestamp' in analytics_data.columns and 'metric_value' in analytics_data.columns:
-                fig = px.line(
-                    analytics_data,
-                    x='timestamp',
-                    y='metric_value',
-                    title='Metric Values Over Time',
-                    markers=True
-                )
-                st.plotly_chart(fig, use_container_width=True)
-        
-        with tab2:
-            st.subheader("Value Distribution")
-            if 'metric_value' in analytics_data.columns:
-                fig = px.histogram(
-                    analytics_data,
-                    x='metric_value',
-                    nbins=30,
-                    title='Distribution of Metric Values'
-                )
-                st.plotly_chart(fig, use_container_width=True)
-        
-        with tab3:
-            st.subheader("Category Statistics")
-            if 'category' in analytics_data.columns:
-                category_stats = analytics_data.groupby('category')['metric_value'].agg([
-                    'count', 'mean', 'std', 'min', 'max'
-                ]).round(2)
-                st.dataframe(category_stats, use_container_width=True)
-    
-    except Exception as e:
-        st.error(f"Error loading analytics: {str(e)}")
-        logger.error(f"Analytics page error: {str(e)}")
-
-
-def page_security():
-    """Security monitoring and event page"""
-    st.markdown('<h1 class="main-header">🔒 Security Monitoring</h1>', unsafe_allow_html=True)
-    
-    try:
-        security_events = db_manager.get_security_events(limit=500)
-        
-        if not security_events.empty:
-            # Critical alerts
-            critical_events = security_events[security_events.get('severity') == 'critical']
-            if not critical_events.empty:
-                st.markdown(
-                    f'<div class="alert-critical"><strong>🚨 CRITICAL ALERTS: {len(critical_events)}</strong></div>',
-                    unsafe_allow_html=True
-                )
-                st.dataframe(critical_events[['id', 'event_type', 'severity', 'timestamp']].head(10), use_container_width=True)
-            
-            st.divider()
-            
-            # Security metrics
-            st.subheader("Security Metrics")
-            col1, col2, col3, col4 = st.columns(4)
-            
-            with col1:
-                st.metric("Total Events", len(security_events))
-            with col2:
-                open_events = len(security_events[security_events.get('status') == 'open'])
-                st.metric("Open Events", open_events)
-            with col3:
-                high_severity = len(security_events[security_events.get('severity').isin(['high', 'critical'])])
-                st.metric("High Severity", high_severity)
-            with col4:
-                resolved = len(security_events[security_events.get('status') == 'resolved'])
-                st.metric("Resolved", resolved)
-            
-            st.divider()
-            
-            # Event visualization
-            tab1, tab2, tab3 = st.tabs(["Timeline", "By Type", "By Severity"])
-            
-            with tab1:
-                st.subheader("Event Timeline")
-                fig = px.scatter(
-                    security_events,
-                    x='timestamp',
-                    y='severity',
-                    color='event_type',
-                    title='Security Events Timeline',
-                    height=400
-                )
-                st.plotly_chart(fig, use_container_width=True)
-            
-            with tab2:
-                st.subheader("Events by Type")
-                if 'event_type' in security_events.columns:
-                    event_types = security_events['event_type'].value_counts()
-                    fig = px.bar(
-                        x=event_types.index,
-                        y=event_types.values,
-                        title='Event Types',
-                        labels={'x': 'Type', 'y': 'Count'}
-                    )
-                    st.plotly_chart(fig, use_container_width=True)
-            
-            with tab3:
-                st.subheader("Events by Severity")
-                if 'severity' in security_events.columns:
-                    severity_counts = security_events['severity'].value_counts()
-                    fig = px.pie(
-                        values=severity_counts.values,
-                        names=severity_counts.index,
-                        title='Event Distribution by Severity',
-                        color_discrete_map={
-                            'critical': '#d32f2f',
-                            'high': '#f57c00',
-                            'medium': '#fbc02d',
-                            'low': '#388e3c'
-                        }
-                    )
-                    st.plotly_chart(fig, use_container_width=True)
-            
-            # Recent events table
-            st.divider()
-            st.subheader("Recent Security Events")
-            st.dataframe(
-                security_events[['id', 'event_type', 'severity', 'status', 'timestamp']].head(20),
-                use_container_width=True
-            )
-        else:
-            st.info("No security events recorded")
-    
-    except Exception as e:
-        st.error(f"Error loading security data: {str(e)}")
-        logger.error(f"Security page error: {str(e)}")
-
-
-def page_settings():
-    """Settings and configuration page"""
-    st.markdown('<h1 class="main-header">🔧 Settings & Configuration</h1>', unsafe_allow_html=True)
-    
-    tab1, tab2, tab3 = st.tabs(["Database", "Alerts", "System Info"])
-    
-    with tab1:
-        st.subheader("Database Management")
-        
-        col1, col2 = st.columns(2)
-        with col1:
-            if st.button("View Database Statistics"):
-                try:
-                    stats = db_manager.get_summary_statistics()
-                    st.json(stats)
-                except Exception as e:
-                    st.error(f"Error: {str(e)}")
-        
-        with col2:
-            if st.button("Export All Data"):
-                st.info("Export functionality would be implemented here")
-    
-    with tab2:
-        st.subheader("Alert Configuration")
-        st.info("Alert thresholds and notification settings")
-        
-        critical_threshold = st.slider("Critical Alert Threshold", 0, 100, 80)
-        email_alerts = st.checkbox("Enable Email Alerts", value=True)
-        email_address = st.text_input("Alert Email", "admin@example.com") if email_alerts else None
-        
-        if st.button("Save Alert Settings"):
-            st.success("Alert settings updated!")
-    
-    with tab3:
-        st.subheader("System Information")
-        
-        info_data = {
-            "Dashboard Version": "1.0.0",
-            "Last Updated": format_timestamp(datetime.now()),
-            "Database Path": "database/dashboard.db",
-            "Log Directory": "logs/",
-            "Python Version": "3.8+",
-            "Streamlit Version": st.__version__
-        }
-        
-        for key, value in info_data.items():
-            st.write(f"**{key}:** {value}")
-
-
-# ============================================================================
-# MAIN APPLICATION
-# ============================================================================
-
-def main():
-    """Main application entry point"""
-    apply_custom_styling()
-    
-    page, date_range, refresh_rate = sidebar_config()
-    
-    # Route to appropriate page
-    if page == "📊 Overview":
-        page_overview()
-    elif page == "📈 Analytics":
-        page_analytics()
-    elif page == "🔒 Security":
-        page_security()
-    elif page == "🔧 Settings":
-        page_settings()
-    
-    # Footer
-    st.divider()
+def _apply_styles():
+    """Enterprise CSS styling for a clean, professional look"""
     st.markdown(
-        "<p style='text-align: center; color: gray;'>"
-        "Integrated Data Analytics and Security Monitoring Dashboard © 2024 | "
-        f"Last updated: {format_timestamp(datetime.now())}"
-        "</p>",
-        unsafe_allow_html=True
+        """
+        <style>
+        /* Page */
+        .stApp { background-color: #f7f9fb; }
+        /* Header */
+        .header-title { font-size:28px; font-weight:700; color:#0b2545; }
+        .header-sub { color:#6b7280; margin-bottom:18px }
+        /* KPI cards */
+        .kpi { background: white; padding: 14px; border-radius: 8px; box-shadow: 0 1px 3px rgba(12,24,48,0.06); }
+        .kpi-label { color:#6b7280; font-size:12px }
+        .kpi-value { font-size:20px; font-weight:700; color:#0b2545 }
+        /* Alerts */
+        .alert { padding:12px; border-radius:8px; margin-bottom:12px }
+        .alert-critical { background:#fff2f2; border-left:4px solid #d32f2f }
+        .alert-warning { background:#fff8e1; border-left:4px solid #f59e0b }
+        </style>
+        """,
+        unsafe_allow_html=True,
     )
 
 
+def sidebar_nav():
+    """Sidebar navigation and global filters"""
+    with st.sidebar:
+        st.markdown("<div class='header-title'>Integrated Dashboard</div>", unsafe_allow_html=True)
+        st.markdown("<div class='header-sub'>Analytics & Security Monitoring</div>", unsafe_allow_html=True)
+
+        page = st.radio("Navigate", [
+            "Overview",
+            "Business Analytics",
+            "Security Monitoring",
+            "Data Management",
+            "System Logs",
+        ])
+
+        st.divider()
+        st.markdown("**Filters**")
+        date_range = st.date_input("Date range",
+                                   value=(datetime.now() - timedelta(days=30), datetime.now()))
+        st.markdown("---")
+        return page, date_range
+
+
+def _kpi_card(label: str, value: str, delta: str = ""):
+    col = st.container()
+    col.markdown(
+        f"<div class='kpi'><div class='kpi-label'>{label}</div><div class='kpi-value'>{value} {delta}</div></div>",
+        unsafe_allow_html=True,
+    )
+
+
+def page_overview(date_range):
+    st.markdown("<h1 style='color:#0b2545'>Overview</h1>", unsafe_allow_html=True)
+    st.markdown("Enterprise summary of KPIs, alerts, and trends.")
+
+    # KPI row
+    k1, k2, k3, k4 = st.columns(4)
+    with k1:
+        _kpi_card("Analytics Records", "—")
+    with k2:
+        _kpi_card("Active Alerts", "—")
+    with k3:
+        _kpi_card("Avg. Response Time", "—")
+    with k4:
+        _kpi_card("System Health", "—")
+
+    st.divider()
+
+    # Alerts and trend charts
+    left, right = st.columns([2, 1])
+
+    with left:
+        st.subheader("Key Trends")
+        # Placeholder time series
+        x = pd.date_range(end=datetime.now(), periods=30)
+        y = np.random.randn(30).cumsum() + 50
+        df = pd.DataFrame({"timestamp": x, "metric": y})
+        fig = px.line(df, x="timestamp", y="metric", title="Metric Trend")
+        st.plotly_chart(fig, use_container_width=True)
+
+        st.subheader("Top Categories")
+        cat_df = pd.DataFrame({"category": ["A", "B", "C", "D"], "value": [120, 80, 60, 30]})
+        fig2 = px.bar(cat_df, x="category", y="value", title="Category Breakdown")
+        st.plotly_chart(fig2, use_container_width=True)
+
+    with right:
+        st.subheader("Recent Alerts")
+        st.markdown("<div class='alert alert-critical'>🚨 Critical: Suspicious login attempts detected</div>", unsafe_allow_html=True)
+        st.markdown("<div class='alert alert-warning'>⚠️ Warning: High memory usage observed</div>", unsafe_allow_html=True)
+        st.divider()
+        st.subheader("Quick Actions")
+        if st.button("Acknowledge Alerts"):
+            st.success("Alerts acknowledged")
+
+
+def page_analytics(date_range):
+    st.markdown("<h1 style='color:#0b2545'>Business Analytics</h1>", unsafe_allow_html=True)
+    st.markdown("Analyze performance metrics and business KPIs.")
+    # Load sales/business data using analytics helpers when available
+    data = pd.DataFrame()
+    if analytics is not None:
+        try:
+            # prefer DB table if present
+            if db_manager:
+                # try load from DB table named 'business_data' or fallback to CSV
+                try:
+                    data = db_manager.read_table('business_data')
+                except Exception:
+                    data = analytics.load_sales_data(source='data/business_data.csv')
+            else:
+                data = analytics.load_sales_data(source='data/business_data.csv')
+        except Exception:
+            data = pd.DataFrame()
+    else:
+        # Fallback placeholder
+        dates = pd.date_range(end=datetime.now(), periods=200)
+        data = pd.DataFrame({
+            "date": dates,
+            "product": np.random.choice(["A","B","C"], size=200),
+            "region": np.random.choice(["North","South","East","West"], size=200),
+            "revenue": np.abs(np.random.randn(200).cumsum() + 1000),
+            "quantity": np.random.randint(1,10, size=200),
+            "customer_type": np.random.choice(["Consumer","Small Business","Enterprise"], size=200),
+        })
+
+    # Ensure date column exists and parsed
+    if 'date' in data.columns:
+        data['date'] = pd.to_datetime(data['date'], errors='coerce')
+    elif 'timestamp' in data.columns:
+        data['date'] = pd.to_datetime(data['timestamp'], errors='coerce')
+
+    # Compute KPIs
+    try:
+        total_rev = analytics.total_revenue(data) if analytics else data.get('revenue', pd.Series()).sum()
+    except Exception:
+        total_rev = float(data.get('revenue', pd.Series()).sum()) if not data.empty else 0.0
+
+    top_prods = analytics.top_products(data, n=10) if analytics else pd.DataFrame()
+    region_perf = analytics.regional_performance(data) if analytics else pd.DataFrame()
+    cust_seg = analytics.customer_segmentation(data) if analytics else pd.DataFrame()
+    monthly = analytics.monthly_sales_trends(data, date_col='date') if analytics else pd.DataFrame()
+    kpis = analytics.kpi_calculations(data, date_col='date') if analytics else {}
+
+    # KPI summary cards
+    c1, c2, c3, c4 = st.columns([2,2,2,2])
+    with c1:
+        _kpi_card('Total Revenue', f"${total_rev:,.2f}")
+    with c2:
+        _kpi_card('Total Orders', f"{kpis.get('total_orders', '—')}")
+    with c3:
+        _kpi_card('Average Order Value', f"${kpis.get('average_order_value', 0):,.2f}")
+    with c4:
+        mom = kpis.get('month_over_month_growth')
+        mom_fmt = f"{mom:.1%}" if isinstance(mom, float) and not np.isnan(mom) else '—'
+        _kpi_card('MoM Growth', mom_fmt)
+
+    st.divider()
+
+    # Interactive charts
+    chart1, chart2 = st.columns([2,1])
+    with chart1:
+        st.subheader('Revenue Trends')
+        if not monthly.empty:
+            fig = px.line(monthly, x='period', y='revenue', title='Monthly Revenue', markers=True)
+            fig.update_layout(template='plotly_white')
+            st.plotly_chart(fig, use_container_width=True)
+        else:
+            st.info('No monthly trend data available')
+
+        st.subheader('Top Products')
+        if not top_prods.empty:
+            fig2 = px.bar(top_prods, x='product', y='revenue', title='Top Products by Revenue', text='revenue')
+            fig2.update_traces(marker_color='indianred')
+            fig2.update_layout(template='plotly_white')
+            st.plotly_chart(fig2, use_container_width=True)
+        else:
+            st.info('No product data available')
+
+    with chart2:
+        st.subheader('Sales by Region')
+        if not region_perf.empty:
+            fig3 = px.bar(region_perf, x='region', y='total_revenue', title='Revenue by Region', text='total_revenue')
+            fig3.update_layout(template='plotly_white', yaxis_title='Revenue')
+            st.plotly_chart(fig3, use_container_width=True)
+        else:
+            st.info('No regional data available')
+
+        st.subheader('Customer Distribution')
+        if not cust_seg.empty:
+            fig4 = px.pie(cust_seg, names='customer_type', values='total_revenue', title='Revenue by Customer Type', hole=0.4)
+            fig4.update_layout(template='plotly_white')
+            st.plotly_chart(fig4, use_container_width=True)
+        else:
+            st.info('No customer segmentation available')
+
+    st.divider()
+    st.subheader('Data Preview')
+    st.dataframe(data.head(100), use_container_width=True)
+
+
+def page_security(date_range):
+    st.markdown("<h1 style='color:#0b2545'>Security Monitoring</h1>", unsafe_allow_html=True)
+    st.markdown("Monitor threats, events, and security KPIs.")
+    # Load and analyze security logs using security_monitor when available
+    logs = pd.DataFrame()
+    outputs = {}
+    if secmon is not None:
+        try:
+            if db_manager:
+                try:
+                    logs = db_manager.read_table('security_logs')
+                except Exception:
+                    logs = secmon.load_security_logs(source='data/security_logs.csv')
+            else:
+                logs = secmon.load_security_logs(source='data/security_logs.csv')
+
+            outputs = secmon.prepare_streamlit_outputs(logs)
+        except Exception:
+            logs = pd.DataFrame()
+            outputs = {}
+    else:
+        # fallback synthetic events
+        logs = pd.DataFrame({
+            "timestamp": pd.date_range(end=datetime.now(), periods=50),
+            "event_type": np.random.choice(["login", "sql_injection", "malware"], 50),
+            "severity": np.random.choice(["low", "medium", "high", "critical"], 50),
+            "ip_address": [f"192.0.2.{i%10}" for i in range(50)],
+            "user": np.random.choice(["alice","bob","carol"], 50)
+        })
+
+    total_events = len(logs)
+    critical = len(logs[logs.get('severity') == 'critical']) if not logs.empty else 0
+    alerts_df = outputs.get('alerts', pd.DataFrame()) if isinstance(outputs, dict) else pd.DataFrame()
+
+    # KPI cards
+    col1, col2 = st.columns(2)
+    with col1:
+        st.metric('Total Events', f"{total_events}")
+    with col2:
+        st.metric('Critical Events', f"{critical}")
+
+    st.divider()
+
+    # Layout: left for timeline & spikes, right for suspicious IPs & alerts
+    left, right = st.columns([2, 1])
+    with left:
+        st.subheader('Event Timeline & Spike Detection')
+        if not logs.empty:
+            # timeline of events colored by severity
+            tl_fig = px.scatter(logs, x='timestamp', y='severity', color='event_type', title='Events Timeline')
+            tl_fig.update_layout(template='plotly_white')
+            st.plotly_chart(tl_fig, use_container_width=True)
+
+        spikes = outputs.get('spikes', pd.DataFrame()) if isinstance(outputs, dict) else pd.DataFrame()
+        if not spikes.empty:
+            st.subheader('Failed Login Spikes')
+            try:
+                spikes_plot = spikes.copy()
+                if 'window_start' in spikes_plot.columns:
+                    spikes_plot['window_start'] = pd.to_datetime(spikes_plot['window_start'])
+                    fig_spike = px.bar(spikes_plot, x='window_start', y='failed_count', title='Failed Logins per Window')
+                    fig_spike.update_layout(template='plotly_white')
+                    st.plotly_chart(fig_spike, use_container_width=True)
+            except Exception:
+                st.info('Unable to render spike chart')
+        else:
+            st.info('No spike events detected')
+
+    with right:
+        st.subheader('Suspicious IPs')
+        suspicious = outputs.get('suspicious_ips', pd.DataFrame()) if isinstance(outputs, dict) else pd.DataFrame()
+        if not suspicious.empty:
+            st.dataframe(suspicious.head(20), use_container_width=True)
+            try:
+                fig_ip = px.bar(suspicious.head(20), x='ip_address', y='failures', title='Top Suspicious IPs')
+                fig_ip.update_layout(template='plotly_white')
+                st.plotly_chart(fig_ip, use_container_width=True)
+            except Exception:
+                pass
+        else:
+            st.info('No suspicious IPs identified')
+
+        st.subheader('Alerts')
+        if not alerts_df.empty:
+            st.dataframe(alerts_df[['timestamp', 'alert_type', 'ip_address', 'user', 'score', 'message']].head(50), use_container_width=True)
+        else:
+            st.info('No alerts generated')
+
+    st.divider()
+    st.subheader('Recent Logs')
+    st.dataframe(logs.tail(200), use_container_width=True)
+
+
+def page_data_management(date_range):
+    st.markdown("<h1 style='color:#0b2545'>Data Management</h1>", unsafe_allow_html=True)
+    st.markdown("Upload, validate, and manage datasets.")
+
+    uploaded = st.file_uploader("Upload CSV", type=["csv"], accept_multiple_files=False)
+    if uploaded:
+        df = pd.read_csv(uploaded)
+        st.success(f"Loaded {len(df)} rows")
+        st.dataframe(df.head(100), use_container_width=True)
+        if st.button("Save to database"):
+            st.info("Save functionality not implemented in this placeholder")
+    else:
+        st.info("No file uploaded — use the sample data below")
+        sample = pd.DataFrame({
+            "id": range(1, 11),
+            "value": np.random.rand(10) * 100,
+            "category": np.random.choice(["alpha", "beta"], 10),
+        })
+        st.dataframe(sample, use_container_width=True)
+
+
+def page_logs(date_range):
+    st.markdown("<h1 style='color:#0b2545'>System Logs</h1>", unsafe_allow_html=True)
+    st.markdown("Review recent system logs and diagnostics.")
+
+    # Show recent log files in logs/ if present
+    try:
+        import os
+        log_dir = os.path.join("logs")
+        if os.path.exists(log_dir):
+            files = [f for f in os.listdir(log_dir) if f.endswith('.log')]
+            file = st.selectbox("Select log file", options=[None] + files)
+            if file:
+                with open(os.path.join(log_dir, file), 'r', encoding='utf-8', errors='ignore') as fh:
+                    st.text_area("Log content", fh.read(), height=400)
+        else:
+            st.info("No logs directory found — logs will appear here when available.")
+    except Exception:
+        st.error("Failed to load logs — filesystem access may be restricted.")
+
+
+def main():
+    _apply_styles()
+    page, date_range = sidebar_nav()
+
+    if page == "Overview":
+        page_overview(date_range)
+    elif page == "Business Analytics":
+        page_analytics(date_range)
+    elif page == "Security Monitoring":
+        page_security(date_range)
+    elif page == "Data Management":
+        page_data_management(date_range)
+    elif page == "System Logs":
+        page_logs(date_range)
+
+    st.markdown("---")
+    st.markdown("<div style='text-align:center; color:#6b7280'>Integrated Analytics & Security Dashboard © 2026</div>", unsafe_allow_html=True)
+
+
 if __name__ == "__main__":
-    logger.info("Dashboard application started")
     main()
