@@ -6,6 +6,8 @@ This is a dry-run draft based on the repository contents visible before the fina
 
 Gradebook scores and final grading decisions are maintained separately by the instructor. Rubric workups, extracted transcripts, run logs, specific debrief questions, and private debrief notes are maintained outside this repository.
 
+Reviewers use reasonable flexible discovery when repository names or folders differ from the requested format. When an artifact is present but hard to locate, duplicated, ambiguously labeled, or outside the requested structure, the work can still be evaluated, but the organization/documentation issue may be noted as a limitation.
+
 ## Reviewed Artifacts
 
 | Area | Relevant Files / Directories |
@@ -26,6 +28,7 @@ Gradebook scores and final grading decisions are maintained separately by the in
 - Video reviewed: Presence or link location only in this draft.
 - Local run attempted: No. This draft does not yet represent a functional run-through.
 - Debrief status: Pending.
+- Structure/naming deviations noted: Preliminary only; final review will distinguish alternate-but-acceptable locations from true missing artifacts.
 
 ## Summary Assessment
 
@@ -77,6 +80,10 @@ The evolution appraisals and portfolio materials should show:
 - Add or clearly label the synthesis paper/report and verify that it stays within the five-page requirement.
 - Add or clearly label the final presentation slides.
 - Add or clearly label the video presentation file or link.
+
+## Structure and Navigation Feedback
+
+The final repository does not need to use identical folder names to every other student's repository, but the required elements should be easy to identify from the root `README`. If a final artifact is stored under a nonstandard name or location, label it clearly and distinguish it from drafts, earlier assignments, or supporting files.
 
 ## Synthesis Feedback
 
