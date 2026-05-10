@@ -34,6 +34,12 @@ Reviewers use reasonable flexible discovery when repository names or folders dif
 
 This dry-run review indicates that `CIDM-6395-Eric-Ocansey` is substantially assembled for final capstone review. The next priority is to make the final structure unmistakable, verify that the produced artifact works from the documented instructions, and tighten the synthesis explanation across the portfolio, prototype, paper, and presentation.
 
+## Strong Missing-Component Flags
+
+Missing or unclear required components are not merely formatting issues. They may reduce the relevant rubric categories and, for major deliverables, may trigger scoring caps during final evaluation.
+
+- No required component is being strongly flagged as missing in this provisional pass. Final review may still identify completeness, quality, or compliance issues.
+
 ## Executive Assessment
 
 This capstone portfolio is currently being reviewed through the `Integrated Data Analytics & Security Monitoring Dashboard` project and the supporting portfolio materials in this repository.
