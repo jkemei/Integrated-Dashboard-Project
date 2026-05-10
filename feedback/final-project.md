@@ -10,14 +10,54 @@ Reviewers use reasonable flexible discovery when repository names or folders dif
 
 ## Reviewed Artifacts
 
-| Area | Relevant Files / Directories |
-| --- | --- |
-| Portfolio | `Assignment_2 Data Management`<br>`Assignment_2 Data Management/Certs`<br>`Assignment_1_Assessing_Data_Analytics_Competency.md`<br>`Assignment_1_Feedback.md`<br>`Assignment_2`<br>`Assignment_2_Feedback.md`<br>`Assignment_3_Feedback.md`<br>`Assignment_4_Feedback.md`<br>`Eric-Ocansey-Evolutions-Feedback.md.gpg`<br>`Assignment 0/Skills Assessment and Inventory-1.pdf`<br>`Assignment 3/annotated-Software20Assessment.md.pdf`<br>`Assignment 3/certs/Software Engineering Principles in Python.pdf`<br>`Assignment 3/Software Systems Assessment.md`<br>`Assignment 4/annotated-Assignment_4_Assessing_Networking_and_Cybersecurity282%29.md.pdf` |
-| Synthesis Prototype Project Demo | `Integrated Dashboard Project`<br>`Integrated Dashboard Project/CIDM-6395-Eric-Ocansey`<br>`dashboard.py`<br>`Integrated_Analytics_Security_Dashboard_Presentation.pptx`<br>`Assignment 3/certs/Creating Dashboards in Tableau.pdf`<br>`Integrated Dashboard Project/.gitignore`<br>`Integrated Dashboard Project/analytics.py`<br>`Integrated Dashboard Project/dashboard.py`<br>`Integrated Dashboard Project/database.py`<br>`Integrated Dashboard Project/re.md` |
-| Synthesis Paper / Report | `ms_cisba_capstone_synthesis_paper.md` |
-| Presentation Slides | `Integrated_Analytics_Security_Dashboard_Presentation.pptx` |
-| Video Presentation | `Integrated Project Presentation Recording_.mp4` |
-| Other Supporting Evidence | `README.md`<br>`.gitignore`<br>`project-planning-discussion.md`<br>`requirements.txt` |
+### Portfolio
+
+- `Assignment_2 Data Management`
+- `Assignment_2 Data Management/Certs`
+- `Assignment_1_Assessing_Data_Analytics_Competency.md`
+- `Assignment_1_Feedback.md`
+- `Assignment_2`
+- `Assignment_2_Feedback.md`
+- `Assignment_3_Feedback.md`
+- `Assignment_4_Feedback.md`
+- `Eric-Ocansey-Evolutions-Feedback.md.gpg`
+- `Assignment 0/Skills Assessment and Inventory-1.pdf`
+- `Assignment 3/annotated-Software20Assessment.md.pdf`
+- `Assignment 3/certs/Software Engineering Principles in Python.pdf`
+- `Assignment 3/Software Systems Assessment.md`
+- `Assignment 4/annotated-Assignment_4_Assessing_Networking_and_Cybersecurity282%29.md.pdf`
+
+### Synthesis Prototype Project Demo
+
+- `Integrated Dashboard Project`
+- `Integrated Dashboard Project/CIDM-6395-Eric-Ocansey`
+- `dashboard.py`
+- `Integrated_Analytics_Security_Dashboard_Presentation.pptx`
+- `Assignment 3/certs/Creating Dashboards in Tableau.pdf`
+- `Integrated Dashboard Project/.gitignore`
+- `Integrated Dashboard Project/analytics.py`
+- `Integrated Dashboard Project/dashboard.py`
+- `Integrated Dashboard Project/database.py`
+- `Integrated Dashboard Project/re.md`
+
+### Synthesis Paper / Report
+
+- `ms_cisba_capstone_synthesis_paper.md`
+
+### Presentation Slides
+
+- `Integrated_Analytics_Security_Dashboard_Presentation.pptx`
+
+### Video Presentation
+
+- `Integrated Project Presentation Recording_.mp4`
+
+### Other Supporting Evidence
+
+- `README.md`
+- `.gitignore`
+- `project-planning-discussion.md`
+- `requirements.txt`
 
 ## Review Status
 
