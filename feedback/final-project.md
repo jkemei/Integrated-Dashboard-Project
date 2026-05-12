@@ -1,191 +1,93 @@
 # Final Capstone Feedback
 
-**DRAFT AS OF 2026-05-10**
+**DRAFT AS OF 2026-05-12**
 
-This is a provisional dry-run review based on the repository contents visible before the final submission deadline. It is not the final evaluation, and it should be treated as provisional until the deadline has passed and the repository is reviewed again.
+This is provisional dry-run feedback based on the repository contents visible before the final submission window fully closes. I reviewed the repository as submitted capstone evidence, including the portfolio materials, prototype source, synthesis paper, slide deck, and recorded presentation.
 
-Gradebook scores and final grading decisions are maintained separately by the instructor. Rubric workups, extracted transcripts, run logs, specific debrief questions, and private debrief notes are maintained outside this repository.
+## Provisional Rubric Posture
 
-Reviewers use reasonable flexible discovery when repository names or folders differ from the requested format. When an artifact is present but hard to locate, duplicated, ambiguously labeled, or outside the requested structure, the work can still be evaluated, but the organization/documentation issue may be noted as a limitation.
+**Provisional Rubric Score:** `75/100`
 
-## Reviewed Artifacts
+This score is not final until the post-deadline review and debrief are complete. The work has the main capstone components present, but the current submission is materially limited by repository organization, a broken dependency file, and unresolved documentation polish issues.
 
-### Portfolio
+## Required Component Flags
 
-- `Assignment_2 Data Management`
-- `Assignment_2 Data Management/Certs`
-- `Assignment_1_Assessing_Data_Analytics_Competency.md`
-- `Assignment_1_Feedback.md`
-- `Assignment_2`
-- `Assignment_2_Feedback.md`
-- `Assignment_3_Feedback.md`
-- `Assignment_4_Feedback.md`
-- `Eric-Ocansey-Evolutions-Feedback.md.gpg`
-- `Assignment 0/Skills Assessment and Inventory-1.pdf`
-- `Assignment 3/annotated-Software20Assessment.md.pdf`
-- `Assignment 3/certs/Software Engineering Principles in Python.pdf`
-- `Assignment 3/Software Systems Assessment.md`
-- `Assignment 4/annotated-Assignment_4_Assessing_Networking_and_Cybersecurity282%29.md.pdf`
+No major final component is missing in this dry run. I found a prototype, data files, synthesis paper, slides, video presentation, proposal material, and curricular-area reflection evidence.
 
-### Synthesis Prototype Project Demo
-
-- `Integrated Dashboard Project`
-- `Integrated Dashboard Project/CIDM-6395-Eric-Ocansey`
-- `dashboard.py`
-- `Integrated_Analytics_Security_Dashboard_Presentation.pptx`
-- `Assignment 3/certs/Creating Dashboards in Tableau.pdf`
-- `Integrated Dashboard Project/.gitignore`
-- `Integrated Dashboard Project/analytics.py`
-- `Integrated Dashboard Project/dashboard.py`
-- `Integrated Dashboard Project/database.py`
-- `Integrated Dashboard Project/re.md`
-
-### Synthesis Paper / Report
-
-- `ms_cisba_capstone_synthesis_paper.md`
-
-### Presentation Slides
-
-- `Integrated_Analytics_Security_Dashboard_Presentation.pptx`
-
-### Video Presentation
-
-- `Integrated Project Presentation Recording_.mp4`
-
-### Other Supporting Evidence
-
-- `README.md`
-- `.gitignore`
-- `project-planning-discussion.md`
-- `requirements.txt`
-
-## Review Status
-
-- Repository reviewed: Provisional dry-run review as of 2026-05-10.
-- Prototype reviewed: Source/prototype structure and dependency signals reviewed; no local execution attempted in this provisional run.
-- Paper/report reviewed: Extractable report text reviewed for curricular-area and synthesis signals.
-- Presentation materials reviewed: Presentation transcript reviewed from instructor-side extraction; video itself not watched in this provisional run.
-- Video reviewed: Presence or link location only in this draft.
-- Local run attempted: No. This draft does not yet represent a functional run-through.
-- Debrief status: Pending.
-- Structure/naming deviations noted: Preliminary only; final review will distinguish alternate-but-acceptable locations from true missing artifacts.
-
-## Summary Assessment
-
-This dry-run review indicates that `CIDM-6395-Eric-Ocansey` is substantially assembled for final capstone review. The next priority is to make the final structure unmistakable, verify that the produced artifact works from the documented instructions, and tighten the synthesis explanation across the portfolio, prototype, paper, and presentation.
-
-## Strong Missing-Component Flags
-
-Missing or unclear required components are not merely formatting issues. They may reduce the relevant rubric categories and, for major deliverables, may trigger scoring caps during final evaluation.
-
-- No required component is being strongly flagged as missing in this provisional pass. Final review may still identify completeness, quality, or compliance issues.
-
-## Executive Assessment
-
-This capstone portfolio is currently being reviewed through the `Integrated Data Analytics & Security Monitoring Dashboard` project and the supporting portfolio materials in this repository.
-
-At final review, the key question will be whether the repository presents a coherent produced artifact, a clear synthesis argument, and enough included evidence for another reader to understand both the technical work and the student learning trajectory.
-
-## What This Work Demonstrates
-
-### Technical Competency
-
-This provisional pass reviewed source/prototype structure, setup signals, and included data/resource indicators where they were available. Current evidence signals:
-
-- Prototype/source scan found 12 source or notebook file(s), giving the final review concrete implementation material to inspect.
-- Dependency/setup signals are present: `Integrated Dashboard Project/requirements.txt`, `requirements.txt`.
-- Detected likely tools/frameworks: matplotlib, numpy, pandas, plotly, scikit, sqlalchemy, sqlite, streamlit.
-- Data/resource scan found 2 likely data or database file(s).
-- Prototype path candidates were identified for inspection.
-
-### Synthesis Achievement
-
-The project should demonstrate curricular integration across:
-
-- `Software Systems`: how the produced artifact is designed, implemented, organized, or operated.
-- `Business Analytics / Data Analytics`: how evidence, metrics, analysis, reporting, or decision support shape the artifact.
-- `Data Management`: how data is represented, stored, transformed, validated, or governed.
-- `Cybersecurity and Networking`: how access, risk, infrastructure, connectivity, or operational trust are addressed.
-
-The strongest final version will show these areas depending on one another, not merely appearing as separate checklist items.
-
-### Reflective Insight
-
-The evolution appraisals and portfolio materials should show:
-
-- What you can now do in each curricular area.
-- Where your limitations or next learning needs remain.
-- How prior coursework and portfolio artifacts support the synthesis claim.
+However, several components are difficult to evaluate cleanly because the repository does not follow the requested final-project structure. The required portfolio area folders, final synthesis prototype folder, and additional-deliverables folder are not clearly separated in the requested way. This does not make the artifacts disappear, but it does reduce navigability and will have evaluation consequence under portfolio structure, documentation, and professionalism/readiness.
 
 ## What Is Strong
 
-- The repository has a root README, which gives the final reviewer an entry point.
-- The portfolio appears to include evidence across Software Systems, Business/Data Analytics, Data Management, and Cybersecurity/Networking.
-- A prototype or capstone project area is identifiable in the repository.
-- A synthesis paper/report candidate is identifiable for final review.
-- Presentation slide materials are identifiable.
+The project idea is coherent: an integrated Streamlit dashboard that combines business analytics, data management, software implementation, and security monitoring in one environment. The synthesis paper explains the four curricular areas clearly and gives a process model that connects operational/security data, storage, analytics/monitoring logic, visualization, and decision support.
+
+The recorded presentation is present and within the required time range. It addresses the produced artifact, explains the dashboard, discusses the technology stack, and forecasts future improvements such as cloud deployment, streaming analytics, machine-learning anomaly detection, role-based access control, and enterprise database architecture.
+
+The curricular reflections are substantive. They give a broad account of your growth across analytics, data management, software systems, and cybersecurity/networking, including strengths and continuing learning gaps.
 
 ## What Needs Attention
 
-- Before the final deadline, verify that every referenced artifact is included directly in the repository and not only linked externally.
-- Check that each area folder has a README explaining what the final evolution contains and why it matters.
+The root `README.md` begins with an unresolved merge-conflict marker. That is a significant professionalism issue because the README is the first navigation point for the final portfolio.
+
+The submitted `requirements.txt` does not install cleanly in the review environment. It pins `numpy==2.3.2` while also pinning `matplotlib==3.8.1`, which requires `numpy<2`. That makes the documented setup path fail before the dashboard can be reproduced from the repository instructions.
+
+The prototype source compiles, and the Streamlit app did return HTTP 200 in an already-equipped local environment. That is good evidence that the UI can serve. But because the dependency file fails, the project is not fully reproducible from the documented setup path.
+
+The prototype contains duplicated or merged module content in places such as `analytics.py` and `security_monitor.py`. This does not prevent compilation, but it makes the code harder to trust, maintain, and explain as a final artifact.
+
+Some implemented features are still placeholders. For example, the data-management upload page displays a CSV preview but says saving to the database is not implemented. That limits the strength of the data-management claim in the produced artifact.
 
 ## Structure and Navigation Feedback
 
-The final repository does not need to use identical folder names to every other student's repository, but the required elements should be easy to identify from the root `README`. If a final artifact is stored under a nonstandard name or location, label it clearly and distinguish it from drafts, earlier assignments, or supporting files.
+The repository needs a clearer final-submission structure. The requested final portfolio should make these areas easy to identify from the root:
+
+- Software Systems
+- Business Analytics
+- Data Management
+- Cybersecurity and Networking
+- Synthesis Prototype Project Demo
+- Additional deliverables, including report, slides, and video
+
+Your artifacts are present, but they are scattered across top-level files, assignment folders, duplicate project folders, and differently named proposal folders. The final reader should not need to infer which version is final.
 
 ## Synthesis Feedback
 
-The final synthesis claim should make the connection among Software Systems, Business Analytics, Data Management, and Cybersecurity/Networking explicit. The strongest version will explain how the prototype depends on these areas working together as a process.
+The synthesis argument is strongest in the paper and video. The paper clearly defines SS, BA, DM, and CN and explains how the areas operate together.
+
+The prototype shows the same synthesis, but with uneven implementation depth. Software Systems and Business Analytics are the clearest. Data Management is present through SQLite/database modules and sample CSVs, but the dashboard's upload-to-database path is still placeholder-level. Cybersecurity/Networking is represented through monitoring logic and security-log analysis, but it is mostly simulated monitoring rather than hardened system security.
 
 ## Prototype Feedback
 
-The prototype review will focus on whether the artifact works, whether the data and resources are included, whether the README gives a reproducible path to run or inspect it, and whether the implementation shows at least three curricular areas working together structurally.
+The prototype has real implementation substance: Streamlit UI, analytics helpers, security-monitoring functions, SQLite database manager code, sample business data, sample security logs, and scripts for generating datasets.
 
-Current provisional prototype/code evidence:
-
-- Prototype/source scan found 12 source or notebook file(s), giving the final review concrete implementation material to inspect.
-- Dependency/setup signals are present: `Integrated Dashboard Project/requirements.txt`, `requirements.txt`.
-- Detected likely tools/frameworks: matplotlib, numpy, pandas, plotly, scikit, sqlalchemy, sqlite, streamlit.
-- Data/resource scan found 2 likely data or database file(s).
-- Prototype path candidates were identified for inspection.
+The most important correction is reproducibility. A reader should be able to clone the repo, install dependencies, and run the documented command without resolving version conflicts manually. Fixing `requirements.txt`, removing merge-conflict residue, and clarifying the single final project folder would substantially improve the artifact.
 
 ## Paper / Report Feedback
 
-The final paper/report should define Software Systems, Business Analytics, Data Management, and Cybersecurity/Networking in your own terms, then explain how those areas connect through the produced artifact. Use specific portfolio artifacts as evidence rather than relying only on broad claims.
+The paper is concise, readable, and aligned with the assignment parameters. It defines the curricular areas in your own terms, gives a process understanding of how the areas connect, and refers to portfolio evolution at a broad level.
 
-Current provisional paper/report evidence:
-
-- Extractable report text reviewed from `ms_cisba_capstone_synthesis_paper.md` (1471 approximate words in extracted text).
-- Report text references these curricular areas: Software Systems, Business/Data Analytics, Data Management, Cybersecurity/Networking.
-- Report text explicitly uses synthesis language.
-- Report text appears to reference portfolio/evolution evidence.
+The main improvement would be more specific references to exact portfolio artifacts and exact prototype files. The synthesis claim is sound, but it would be stronger if it pointed to concrete evidence rather than mostly describing categories of coursework.
 
 ## Presentation Feedback
 
-The presentation should center on the produced artifact, explain the synthesis embodied in that artifact, and forecast what a fully realized version would do better or more effectively.
+The video presentation is a meaningful part of the submission. It explains the project purpose, problem, objective, technology stack, dashboard functions, curricular synthesis, and future-state improvements.
 
-Current provisional presentation evidence:
-
-- Presentation transcript extraction reviewed 1 file(s) with 198 approximate extracted words.
-- Presentation transcript appears to address the produced artifact.
-- Presentation transcript includes future-state, limitation, or next-step language.
+The slide deck itself is much thinner than the spoken presentation. Many slides contain only titles, and several later slides are image snapshots. The video compensates for some of that, but the deck should stand better on its own as a professional presentation artifact.
 
 ## Debrief Territory: Feedback Themes
 
-The debrief conversation may draw from these broad themes. These are not the specific questions for the meeting; they are intended to help you understand the territory the discussion will cover.
+These are broad themes for the debrief conversation, not the specific questions.
 
-1. `Project purpose and problem framing`
-2. `Curricular synthesis across SS, BA, DM, and CN`
-3. `Prototype design rationale`
-4. `Technical implementation choices`
-5. `Data sources, data quality, and reproducibility`
-6. `User needs and stakeholder value`
-7. `Evidence used in the synthesis paper/report`
-8. `Security, risk, and operational readiness`
-9. `Limitations, trade-offs, and future-state forecast`
-10. `Professional ownership, including any AI-assisted work`
+1. Project purpose and stakeholder value
+2. Curricular synthesis across SS, BA, DM, and CN
+3. Prototype architecture and module boundaries
+4. Reproducibility and dependency management
+5. Data-management implementation depth
+6. Security-monitoring assumptions and limits
+7. Evidence used in the synthesis paper
+8. Repository organization and final-submission professionalism
+9. Fully realized future-state design
+10. Ownership of implementation choices and next learning steps
 
 ## Most Important Next Step
 
-Before the final deadline, make the repository navigable from the root README and verify that every required artifact can be located, opened, and understood without relying on private context outside the repository.
+Make the final repository clean and reproducible: resolve the README merge conflict, fix the dependency pins, identify one final prototype folder, and make the root README point directly to each required final deliverable.
