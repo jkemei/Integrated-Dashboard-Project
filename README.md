@@ -1,5 +1,3 @@
-<<<<<<< HEAD
----
 # Integrated Data Analytics & Security Monitoring Dashboard
 
 Professional Streamlit dashboard for combined analytics and security monitoring. This project is a demonstration-grade, extensible template for ingesting, analyzing, and visualizing operational and security data with attractive, responsive UI components.
