@@ -1,0 +1,1001 @@
+transaction_id,date,product,department,revenue,quantity,region,customer_type
+T0000001,2023-01-08,AlphaPhone X,Electronics,10738.56,14,North,Enterprise
+T0000002,2023-02-15,AlphaPad Pro,Electronics,7482.51,7,South,Small Business
+T0000003,2023-03-22,Cable Plus,Accessories,347.83,20,East,Consumer
+T0000004,2023-04-01,Wireless Charger,Accessories,509.47,13,West,Enterprise
+T0000005,2023-05-08,SmartWatch S,Wearables,1628.46,6,Central,Small Business
+T0000006,2023-06-15,Laptop L15,Computers,20275.09,19,North,Consumer
+T0000007,2023-07-22,Desk Lamp,Home,599.88,12,South,Enterprise
+T0000008,2023-08-01,Office Chair,Furniture,1104.45,5,East,Small Business
+T0000009,2023-09-08,Cloud Storage 1TB,Services,1621.62,18,West,Consumer
+T0000010,2023-10-15,Analytics Pro,Software,112188.78,11,Central,Enterprise
+T0000011,2023-11-22,AlphaPhone X,Electronics,3611.48,4,North,Small Business
+T0000012,2023-12-01,AlphaPad Pro,Electronics,15794.19,17,South,Consumer
+T0000013,2024-01-08,Cable Plus,Accessories,207.90,10,East,Enterprise
+T0000014,2024-02-15,Wireless Charger,Accessories,137.97,3,West,Small Business
+T0000015,2024-03-22,SmartWatch S,Wearables,3784.80,16,Central,Consumer
+T0000016,2024-04-01,Laptop L15,Computers,11438.46,9,North,Enterprise
+T0000017,2024-05-08,Desk Lamp,Home,85.98,2,South,Small Business
+T0000018,2024-06-15,Office Chair,Furniture,2895.45,15,East,Consumer
+T0000019,2024-07-22,Cloud Storage 1TB,Services,855.36,8,West,Enterprise
+T0000020,2024-08-01,Analytics Pro,Software,8799.12,1,Central,Small Business
+T0000021,2024-09-08,AlphaPhone X,Electronics,11074.14,14,North,Consumer
+T0000022,2024-10-15,AlphaPad Pro,Electronics,7692.30,7,South,Enterprise
+T0000023,2024-11-22,Cable Plus,Accessories,359.82,20,East,Small Business
+T0000024,2024-12-01,Wireless Charger,Accessories,525.07,13,West,Consumer
+T0000025,2023-01-08,SmartWatch S,Wearables,1673.28,6,Central,Enterprise
+T0000026,2023-02-15,Laptop L15,Computers,20958.52,19,North,Small Business
+T0000027,2023-03-22,Desk Lamp,Home,617.88,12,South,Consumer
+T0000028,2023-04-01,Office Chair,Furniture,1134.30,5,East,Enterprise
+T0000029,2023-05-08,Cloud Storage 1TB,Services,1675.08,18,West,Small Business
+T0000030,2023-06-15,Analytics Pro,Software,115488.45,11,Central,Consumer
+T0000031,2023-07-22,AlphaPhone X,Electronics,2716.60,4,North,Enterprise
+T0000032,2023-08-01,AlphaPad Pro,Electronics,16303.68,17,South,Small Business
+T0000033,2023-09-08,Cable Plus,Accessories,213.89,10,East,Consumer
+T0000034,2023-10-15,Wireless Charger,Accessories,104.37,3,West,Enterprise
+T0000035,2023-11-22,SmartWatch S,Wearables,3904.32,16,Central,Small Business
+T0000036,2023-12-01,Laptop L15,Computers,11762.19,9,North,Consumer
+T0000037,2024-01-08,Desk Lamp,Home,88.98,2,South,Enterprise
+T0000038,2024-02-15,Office Chair,Furniture,2985.00,15,East,Small Business
+T0000039,2024-03-22,Cloud Storage 1TB,Services,879.12,8,West,Consumer
+T0000040,2024-04-01,Analytics Pro,Software,9099.09,1,Central,Enterprise
+T0000041,2024-05-08,AlphaPhone X,Electronics,11409.72,14,North,Small Business
+T0000042,2024-06-15,AlphaPad Pro,Electronics,7902.09,7,South,Consumer
+T0000043,2024-07-22,Cable Plus,Accessories,371.81,20,East,Enterprise
+T0000044,2024-08-01,Wireless Charger,Accessories,540.66,13,West,Small Business
+T0000045,2024-09-08,SmartWatch S,Wearables,1718.10,6,Central,Consumer
+T0000046,2024-10-15,Laptop L15,Computers,21641.95,19,North,Enterprise
+T0000047,2024-11-22,Desk Lamp,Home,635.87,12,South,Small Business
+T0000048,2024-12-01,Office Chair,Furniture,855.70,5,East,Consumer
+T0000049,2023-01-08,Cloud Storage 1TB,Services,1728.54,18,West,Enterprise
+T0000050,2023-02-15,Analytics Pro,Software,118788.12,11,Central,Small Business
+T0000051,2023-03-22,AlphaPhone X,Electronics,2812.48,4,North,Consumer
+T0000052,2023-04-01,AlphaPad Pro,Electronics,16813.17,17,South,Enterprise
+T0000053,2023-05-08,Cable Plus,Accessories,219.89,10,East,Small Business
+T0000054,2023-06-15,Wireless Charger,Accessories,107.97,3,West,Consumer
+T0000055,2023-07-22,SmartWatch S,Wearables,4023.84,16,Central,Enterprise
+T0000056,2023-08-01,Laptop L15,Computers,12085.92,9,North,Small Business
+T0000057,2023-09-08,Desk Lamp,Home,91.98,2,South,Consumer
+T0000058,2023-10-15,Office Chair,Furniture,3074.55,15,East,Enterprise
+T0000059,2023-11-22,Cloud Storage 1TB,Services,902.88,8,West,Small Business
+T0000060,2023-12-01,Analytics Pro,Software,9399.06,1,Central,Consumer
+T0000061,2024-01-08,AlphaPhone X,Electronics,11745.30,14,North,Enterprise
+T0000062,2024-02-15,AlphaPad Pro,Electronics,5944.05,7,South,Small Business
+T0000063,2024-03-22,Cable Plus,Accessories,383.81,20,East,Consumer
+T0000064,2024-04-01,Wireless Charger,Accessories,556.26,13,West,Enterprise
+T0000065,2024-05-08,SmartWatch S,Wearables,1299.78,6,Central,Small Business
+T0000066,2024-06-15,Laptop L15,Computers,22325.38,19,North,Consumer
+T0000067,2024-07-22,Desk Lamp,Home,653.87,12,South,Enterprise
+T0000068,2024-08-01,Office Chair,Furniture,885.55,5,East,Small Business
+T0000069,2024-09-08,Cloud Storage 1TB,Services,1782.00,18,West,Consumer
+T0000070,2024-10-15,Analytics Pro,Software,122087.79,11,Central,Enterprise
+T0000071,2024-11-22,AlphaPhone X,Electronics,2908.36,4,North,Small Business
+T0000072,2024-12-01,AlphaPad Pro,Electronics,17322.66,17,South,Consumer
+T0000073,2023-01-08,Cable Plus,Accessories,225.89,10,East,Enterprise
+T0000074,2023-02-15,Wireless Charger,Accessories,111.57,3,West,Small Business
+T0000075,2023-03-22,SmartWatch S,Wearables,4143.36,16,Central,Consumer
+T0000076,2023-04-01,Laptop L15,Computers,12409.65,9,North,Enterprise
+T0000077,2023-05-08,Desk Lamp,Home,94.98,2,South,Small Business
+T0000078,2023-06-15,Office Chair,Furniture,3164.10,15,East,Consumer
+T0000079,2023-07-22,Cloud Storage 1TB,Services,681.12,8,West,Enterprise
+T0000080,2023-08-01,Analytics Pro,Software,9699.03,1,Central,Small Business
+T0000081,2023-09-08,AlphaPhone X,Electronics,12080.88,14,North,Consumer
+T0000082,2023-10-15,AlphaPad Pro,Electronics,6153.84,7,South,Enterprise
+T0000083,2023-11-22,Cable Plus,Accessories,395.80,20,East,Small Business
+T0000084,2023-12-01,Wireless Charger,Accessories,571.86,13,West,Consumer
+T0000085,2024-01-08,SmartWatch S,Wearables,1344.60,6,Central,Enterprise
+T0000086,2024-02-15,Laptop L15,Computers,23008.81,19,North,Small Business
+T0000087,2024-03-22,Desk Lamp,Home,671.87,12,South,Consumer
+T0000088,2024-04-01,Office Chair,Furniture,915.40,5,East,Enterprise
+T0000089,2024-05-08,Cloud Storage 1TB,Services,1835.46,18,West,Small Business
+T0000090,2024-06-15,Analytics Pro,Software,125387.46,11,Central,Consumer
+T0000091,2024-07-22,AlphaPhone X,Electronics,3004.24,4,North,Enterprise
+T0000092,2024-08-01,AlphaPad Pro,Electronics,17832.15,17,South,Small Business
+T0000093,2024-09-08,Cable Plus,Accessories,169.91,10,East,Consumer
+T0000094,2024-10-15,Wireless Charger,Accessories,115.17,3,West,Enterprise
+T0000095,2024-11-22,SmartWatch S,Wearables,4262.88,16,Central,Small Business
+T0000096,2024-12-01,Laptop L15,Computers,9388.17,9,North,Consumer
+T0000097,2023-01-08,Desk Lamp,Home,97.98,2,South,Enterprise
+T0000098,2023-02-15,Office Chair,Furniture,3253.65,15,East,Small Business
+T0000099,2023-03-22,Cloud Storage 1TB,Services,704.88,8,West,Consumer
+T0000100,2023-04-01,Analytics Pro,Software,9999.00,1,Central,Enterprise
+T0000101,2023-05-08,AlphaPhone X,Electronics,12416.46,14,North,Small Business
+T0000102,2023-06-15,AlphaPad Pro,Electronics,6363.63,7,South,Consumer
+T0000103,2023-07-22,Cable Plus,Accessories,407.80,20,East,Enterprise
+T0000104,2023-08-01,Wireless Charger,Accessories,587.45,13,West,Small Business
+T0000105,2023-09-08,SmartWatch S,Wearables,1389.42,6,Central,Consumer
+T0000106,2023-10-15,Laptop L15,Computers,23692.24,19,North,Enterprise
+T0000107,2023-11-22,Desk Lamp,Home,689.86,12,South,Small Business
+T0000108,2023-12-01,Office Chair,Furniture,945.25,5,East,Consumer
+T0000109,2024-01-08,Cloud Storage 1TB,Services,1888.92,18,West,Enterprise
+T0000110,2024-02-15,Analytics Pro,Software,94590.54,11,Central,Small Business
+T0000111,2024-03-22,AlphaPhone X,Electronics,3100.12,4,North,Consumer
+T0000112,2024-04-01,AlphaPad Pro,Electronics,18341.64,17,South,Enterprise
+T0000113,2024-05-08,Cable Plus,Accessories,175.91,10,East,Small Business
+T0000114,2024-06-15,Wireless Charger,Accessories,118.77,3,West,Consumer
+T0000115,2024-07-22,SmartWatch S,Wearables,4382.40,16,Central,Enterprise
+T0000116,2024-08-01,Laptop L15,Computers,9711.90,9,North,Small Business
+T0000117,2024-09-08,Desk Lamp,Home,100.98,2,South,Consumer
+T0000118,2024-10-15,Office Chair,Furniture,3343.20,15,East,Enterprise
+T0000119,2024-11-22,Cloud Storage 1TB,Services,728.64,8,West,Small Business
+T0000120,2024-12-01,Analytics Pro,Software,10298.97,1,Central,Consumer
+T0000121,2023-01-08,AlphaPhone X,Electronics,12752.04,14,North,Enterprise
+T0000122,2023-02-15,AlphaPad Pro,Electronics,6573.42,7,South,Small Business
+T0000123,2023-03-22,Cable Plus,Accessories,419.79,20,East,Consumer
+T0000124,2023-04-01,Wireless Charger,Accessories,441.89,13,West,Enterprise
+T0000125,2023-05-08,SmartWatch S,Wearables,1434.24,6,Central,Small Business
+T0000126,2023-06-15,Laptop L15,Computers,24375.67,19,North,Consumer
+T0000127,2023-07-22,Desk Lamp,Home,521.90,12,South,Enterprise
+T0000128,2023-08-01,Office Chair,Furniture,975.10,5,East,Small Business
+T0000129,2023-09-08,Cloud Storage 1TB,Services,1942.38,18,West,Consumer
+T0000130,2023-10-15,Analytics Pro,Software,97890.21,11,Central,Enterprise
+T0000131,2023-11-22,AlphaPhone X,Electronics,3196.00,4,North,Small Business
+T0000132,2023-12-01,AlphaPad Pro,Electronics,18851.13,17,South,Consumer
+T0000133,2024-01-08,Cable Plus,Accessories,181.91,10,East,Enterprise
+T0000134,2024-02-15,Wireless Charger,Accessories,122.37,3,West,Small Business
+T0000135,2024-03-22,SmartWatch S,Wearables,4501.92,16,Central,Consumer
+T0000136,2024-04-01,Laptop L15,Computers,10035.63,9,North,Enterprise
+T0000137,2024-05-08,Desk Lamp,Home,103.98,2,South,Small Business
+T0000138,2024-06-15,Office Chair,Furniture,3432.75,15,East,Consumer
+T0000139,2024-07-22,Cloud Storage 1TB,Services,752.40,8,West,Enterprise
+T0000140,2024-08-01,Analytics Pro,Software,10598.94,1,Central,Small Business
+T0000141,2024-09-08,AlphaPhone X,Electronics,9619.96,14,North,Consumer
+T0000142,2024-10-15,AlphaPad Pro,Electronics,6783.21,7,South,Enterprise
+T0000143,2024-11-22,Cable Plus,Accessories,431.78,20,East,Small Business
+T0000144,2024-12-01,Wireless Charger,Accessories,457.49,13,West,Consumer
+T0000145,2023-01-08,SmartWatch S,Wearables,1479.06,6,Central,Enterprise
+T0000146,2023-02-15,Laptop L15,Computers,25059.10,19,North,Small Business
+T0000147,2023-03-22,Desk Lamp,Home,539.89,12,South,Consumer
+T0000148,2023-04-01,Office Chair,Furniture,1004.95,5,East,Enterprise
+T0000149,2023-05-08,Cloud Storage 1TB,Services,1995.84,18,West,Small Business
+T0000150,2023-06-15,Analytics Pro,Software,101189.88,11,Central,Consumer
+T0000151,2023-07-22,AlphaPhone X,Electronics,3291.88,4,North,Enterprise
+T0000152,2023-08-01,AlphaPad Pro,Electronics,19360.62,17,South,Small Business
+T0000153,2023-09-08,Cable Plus,Accessories,187.91,10,East,Consumer
+T0000154,2023-10-15,Wireless Charger,Accessories,125.97,3,West,Enterprise
+T0000155,2023-11-22,SmartWatch S,Wearables,3386.40,16,Central,Small Business
+T0000156,2023-12-01,Laptop L15,Computers,10359.36,9,North,Consumer
+T0000157,2024-01-08,Desk Lamp,Home,106.98,2,South,Enterprise
+T0000158,2024-02-15,Office Chair,Furniture,2596.95,15,East,Small Business
+T0000159,2024-03-22,Cloud Storage 1TB,Services,776.16,8,West,Consumer
+T0000160,2024-04-01,Analytics Pro,Software,10898.91,1,Central,Enterprise
+T0000161,2024-05-08,AlphaPhone X,Electronics,9955.54,14,North,Small Business
+T0000162,2024-06-15,AlphaPad Pro,Electronics,6993.00,7,South,Consumer
+T0000163,2024-07-22,Cable Plus,Accessories,443.78,20,East,Enterprise
+T0000164,2024-08-01,Wireless Charger,Accessories,473.08,13,West,Small Business
+T0000165,2024-09-08,SmartWatch S,Wearables,1523.88,6,Central,Consumer
+T0000166,2024-10-15,Laptop L15,Computers,25742.53,19,North,Enterprise
+T0000167,2024-11-22,Desk Lamp,Home,557.89,12,South,Small Business
+T0000168,2024-12-01,Office Chair,Furniture,1034.80,5,East,Consumer
+T0000169,2023-01-08,Cloud Storage 1TB,Services,2049.30,18,West,Enterprise
+T0000170,2023-02-15,Analytics Pro,Software,104489.55,11,Central,Small Business
+T0000171,2023-03-22,AlphaPhone X,Electronics,3387.76,4,North,Consumer
+T0000172,2023-04-01,AlphaPad Pro,Electronics,14605.38,17,South,Enterprise
+T0000173,2023-05-08,Cable Plus,Accessories,193.90,10,East,Small Business
+T0000174,2023-06-15,Wireless Charger,Accessories,129.57,3,West,Consumer
+T0000175,2023-07-22,SmartWatch S,Wearables,3505.92,16,Central,Enterprise
+T0000176,2023-08-01,Laptop L15,Computers,10683.09,9,North,Small Business
+T0000177,2023-09-08,Desk Lamp,Home,109.98,2,South,Consumer
+T0000178,2023-10-15,Office Chair,Furniture,2686.50,15,East,Enterprise
+T0000179,2023-11-22,Cloud Storage 1TB,Services,799.92,8,West,Small Business
+T0000180,2023-12-01,Analytics Pro,Software,11198.88,1,Central,Consumer
+T0000181,2024-01-08,AlphaPhone X,Electronics,10291.12,14,North,Enterprise
+T0000182,2024-02-15,AlphaPad Pro,Electronics,7202.79,7,South,Small Business
+T0000183,2024-03-22,Cable Plus,Accessories,455.77,20,East,Consumer
+T0000184,2024-04-01,Wireless Charger,Accessories,488.68,13,West,Enterprise
+T0000185,2024-05-08,SmartWatch S,Wearables,1568.70,6,Central,Small Business
+T0000186,2024-06-15,Laptop L15,Computers,19363.85,19,North,Consumer
+T0000187,2024-07-22,Desk Lamp,Home,575.88,12,South,Enterprise
+T0000188,2024-08-01,Office Chair,Furniture,1064.65,5,East,Small Business
+T0000189,2024-09-08,Cloud Storage 1TB,Services,1550.34,18,West,Consumer
+T0000190,2024-10-15,Analytics Pro,Software,107789.22,11,Central,Enterprise
+T0000191,2024-11-22,AlphaPhone X,Electronics,3483.64,4,North,Small Business
+T0000192,2024-12-01,AlphaPad Pro,Electronics,15114.87,17,South,Consumer
+T0000193,2023-01-08,Cable Plus,Accessories,199.90,10,East,Enterprise
+T0000194,2023-02-15,Wireless Charger,Accessories,133.17,3,West,Small Business
+T0000195,2023-03-22,SmartWatch S,Wearables,3625.44,16,Central,Consumer
+T0000196,2023-04-01,Laptop L15,Computers,11006.82,9,North,Enterprise
+T0000197,2023-05-08,Desk Lamp,Home,112.98,2,South,Small Business
+T0000198,2023-06-15,Office Chair,Furniture,2776.05,15,East,Consumer
+T0000199,2023-07-22,Cloud Storage 1TB,Services,823.68,8,West,Enterprise
+T0000200,2023-08-01,Analytics Pro,Software,11498.85,1,Central,Small Business
+T0000201,2023-09-08,AlphaPhone X,Electronics,10626.70,14,North,Consumer
+T0000202,2023-10-15,AlphaPad Pro,Electronics,7412.58,7,South,Enterprise
+T0000203,2023-11-22,Cable Plus,Accessories,343.83,20,East,Small Business
+T0000204,2023-12-01,Wireless Charger,Accessories,504.27,13,West,Consumer
+T0000205,2024-01-08,SmartWatch S,Wearables,1613.52,6,Central,Enterprise
+T0000206,2024-02-15,Laptop L15,Computers,20047.28,19,North,Small Business
+T0000207,2024-03-22,Desk Lamp,Home,593.88,12,South,Consumer
+T0000208,2024-04-01,Office Chair,Furniture,1094.50,5,East,Enterprise
+T0000209,2024-05-08,Cloud Storage 1TB,Services,1603.80,18,West,Small Business
+T0000210,2024-06-15,Analytics Pro,Software,111088.89,11,Central,Consumer
+T0000211,2024-07-22,AlphaPhone X,Electronics,3579.52,4,North,Enterprise
+T0000212,2024-08-01,AlphaPad Pro,Electronics,15624.36,17,South,Small Business
+T0000213,2024-09-08,Cable Plus,Accessories,205.90,10,East,Consumer
+T0000214,2024-10-15,Wireless Charger,Accessories,136.77,3,West,Enterprise
+T0000215,2024-11-22,SmartWatch S,Wearables,3744.96,16,Central,Small Business
+T0000216,2024-12-01,Laptop L15,Computers,11330.55,9,North,Consumer
+T0000217,2023-01-08,Desk Lamp,Home,84.98,2,South,Enterprise
+T0000218,2023-02-15,Office Chair,Furniture,2865.60,15,East,Small Business
+T0000219,2023-03-22,Cloud Storage 1TB,Services,847.44,8,West,Consumer
+T0000220,2023-04-01,Analytics Pro,Software,8699.13,1,Central,Enterprise
+T0000221,2023-05-08,AlphaPhone X,Electronics,10962.28,14,North,Small Business
+T0000222,2023-06-15,AlphaPad Pro,Electronics,7622.37,7,South,Consumer
+T0000223,2023-07-22,Cable Plus,Accessories,355.82,20,East,Enterprise
+T0000224,2023-08-01,Wireless Charger,Accessories,519.87,13,West,Small Business
+T0000225,2023-09-08,SmartWatch S,Wearables,1658.34,6,Central,Consumer
+T0000226,2023-10-15,Laptop L15,Computers,20730.71,19,North,Enterprise
+T0000227,2023-11-22,Desk Lamp,Home,611.88,12,South,Small Business
+T0000228,2023-12-01,Office Chair,Furniture,1124.35,5,East,Consumer
+T0000229,2024-01-08,Cloud Storage 1TB,Services,1657.26,18,West,Enterprise
+T0000230,2024-02-15,Analytics Pro,Software,114388.56,11,Central,Small Business
+T0000231,2024-03-22,AlphaPhone X,Electronics,3675.40,4,North,Consumer
+T0000232,2024-04-01,AlphaPad Pro,Electronics,16133.85,17,South,Enterprise
+T0000233,2024-05-08,Cable Plus,Accessories,211.89,10,East,Small Business
+T0000234,2024-06-15,Wireless Charger,Accessories,103.17,3,West,Consumer
+T0000235,2024-07-22,SmartWatch S,Wearables,3864.48,16,Central,Enterprise
+T0000236,2024-08-01,Laptop L15,Computers,11654.28,9,North,Small Business
+T0000237,2024-09-08,Desk Lamp,Home,87.98,2,South,Consumer
+T0000238,2024-10-15,Office Chair,Furniture,2955.15,15,East,Enterprise
+T0000239,2024-11-22,Cloud Storage 1TB,Services,871.20,8,West,Small Business
+T0000240,2024-12-01,Analytics Pro,Software,8999.10,1,Central,Consumer
+T0000241,2023-01-08,AlphaPhone X,Electronics,11297.86,14,North,Enterprise
+T0000242,2023-02-15,AlphaPad Pro,Electronics,7832.16,7,South,Small Business
+T0000243,2023-03-22,Cable Plus,Accessories,367.82,20,East,Consumer
+T0000244,2023-04-01,Wireless Charger,Accessories,535.47,13,West,Enterprise
+T0000245,2023-05-08,SmartWatch S,Wearables,1703.16,6,Central,Small Business
+T0000246,2023-06-15,Laptop L15,Computers,21414.14,19,North,Consumer
+T0000247,2023-07-22,Desk Lamp,Home,629.87,12,South,Enterprise
+T0000248,2023-08-01,Office Chair,Furniture,845.75,5,East,Small Business
+T0000249,2023-09-08,Cloud Storage 1TB,Services,1710.72,18,West,Consumer
+T0000250,2023-10-15,Analytics Pro,Software,117688.23,11,Central,Enterprise
+T0000251,2023-11-22,AlphaPhone X,Electronics,2780.52,4,North,Small Business
+T0000252,2023-12-01,AlphaPad Pro,Electronics,16643.34,17,South,Consumer
+T0000253,2024-01-08,Cable Plus,Accessories,217.89,10,East,Enterprise
+T0000254,2024-02-15,Wireless Charger,Accessories,106.77,3,West,Small Business
+T0000255,2024-03-22,SmartWatch S,Wearables,3984.00,16,Central,Consumer
+T0000256,2024-04-01,Laptop L15,Computers,11978.01,9,North,Enterprise
+T0000257,2024-05-08,Desk Lamp,Home,90.98,2,South,Small Business
+T0000258,2024-06-15,Office Chair,Furniture,3044.70,15,East,Consumer
+T0000259,2024-07-22,Cloud Storage 1TB,Services,894.96,8,West,Enterprise
+T0000260,2024-08-01,Analytics Pro,Software,9299.07,1,Central,Small Business
+T0000261,2024-09-08,AlphaPhone X,Electronics,11633.44,14,North,Consumer
+T0000262,2024-10-15,AlphaPad Pro,Electronics,8041.95,7,South,Enterprise
+T0000263,2024-11-22,Cable Plus,Accessories,379.81,20,East,Small Business
+T0000264,2024-12-01,Wireless Charger,Accessories,551.06,13,West,Consumer
+T0000265,2023-01-08,SmartWatch S,Wearables,1284.84,6,Central,Enterprise
+T0000266,2023-02-15,Laptop L15,Computers,22097.57,19,North,Small Business
+T0000267,2023-03-22,Desk Lamp,Home,647.87,12,South,Consumer
+T0000268,2023-04-01,Office Chair,Furniture,875.60,5,East,Enterprise
+T0000269,2023-05-08,Cloud Storage 1TB,Services,1764.18,18,West,Small Business
+T0000270,2023-06-15,Analytics Pro,Software,120987.90,11,Central,Consumer
+T0000271,2023-07-22,AlphaPhone X,Electronics,2876.40,4,North,Enterprise
+T0000272,2023-08-01,AlphaPad Pro,Electronics,17152.83,17,South,Small Business
+T0000273,2023-09-08,Cable Plus,Accessories,223.89,10,East,Consumer
+T0000274,2023-10-15,Wireless Charger,Accessories,110.37,3,West,Enterprise
+T0000275,2023-11-22,SmartWatch S,Wearables,4103.52,16,Central,Small Business
+T0000276,2023-12-01,Laptop L15,Computers,12301.74,9,North,Consumer
+T0000277,2024-01-08,Desk Lamp,Home,93.98,2,South,Enterprise
+T0000278,2024-02-15,Office Chair,Furniture,3134.25,15,East,Small Business
+T0000279,2024-03-22,Cloud Storage 1TB,Services,673.20,8,West,Consumer
+T0000280,2024-04-01,Analytics Pro,Software,9599.04,1,Central,Enterprise
+T0000281,2024-05-08,AlphaPhone X,Electronics,11969.02,14,North,Small Business
+T0000282,2024-06-15,AlphaPad Pro,Electronics,6083.91,7,South,Consumer
+T0000283,2024-07-22,Cable Plus,Accessories,391.80,20,East,Enterprise
+T0000284,2024-08-01,Wireless Charger,Accessories,566.66,13,West,Small Business
+T0000285,2024-09-08,SmartWatch S,Wearables,1329.66,6,Central,Consumer
+T0000286,2024-10-15,Laptop L15,Computers,22781.00,19,North,Enterprise
+T0000287,2024-11-22,Desk Lamp,Home,665.87,12,South,Small Business
+T0000288,2024-12-01,Office Chair,Furniture,905.45,5,East,Consumer
+T0000289,2023-01-08,Cloud Storage 1TB,Services,1817.64,18,West,Enterprise
+T0000290,2023-02-15,Analytics Pro,Software,124287.57,11,Central,Small Business
+T0000291,2023-03-22,AlphaPhone X,Electronics,2972.28,4,North,Consumer
+T0000292,2023-04-01,AlphaPad Pro,Electronics,17662.32,17,South,Enterprise
+T0000293,2023-05-08,Cable Plus,Accessories,229.88,10,East,Small Business
+T0000294,2023-06-15,Wireless Charger,Accessories,113.97,3,West,Consumer
+T0000295,2023-07-22,SmartWatch S,Wearables,4223.04,16,Central,Enterprise
+T0000296,2023-08-01,Laptop L15,Computers,9280.26,9,North,Small Business
+T0000297,2023-09-08,Desk Lamp,Home,96.98,2,South,Consumer
+T0000298,2023-10-15,Office Chair,Furniture,3223.80,15,East,Enterprise
+T0000299,2023-11-22,Cloud Storage 1TB,Services,696.96,8,West,Small Business
+T0000300,2023-12-01,Analytics Pro,Software,9899.01,1,Central,Consumer
+T0000301,2024-01-08,AlphaPhone X,Electronics,12304.60,14,North,Enterprise
+T0000302,2024-02-15,AlphaPad Pro,Electronics,6293.70,7,South,Small Business
+T0000303,2024-03-22,Cable Plus,Accessories,403.80,20,East,Consumer
+T0000304,2024-04-01,Wireless Charger,Accessories,582.25,13,West,Enterprise
+T0000305,2024-05-08,SmartWatch S,Wearables,1374.48,6,Central,Small Business
+T0000306,2024-06-15,Laptop L15,Computers,23464.43,19,North,Consumer
+T0000307,2024-07-22,Desk Lamp,Home,683.86,12,South,Enterprise
+T0000308,2024-08-01,Office Chair,Furniture,935.30,5,East,Small Business
+T0000309,2024-09-08,Cloud Storage 1TB,Services,1871.10,18,West,Consumer
+T0000310,2024-10-15,Analytics Pro,Software,93490.65,11,Central,Enterprise
+T0000311,2024-11-22,AlphaPhone X,Electronics,3068.16,4,North,Small Business
+T0000312,2024-12-01,AlphaPad Pro,Electronics,18171.81,17,South,Consumer
+T0000313,2023-01-08,Cable Plus,Accessories,173.91,10,East,Enterprise
+T0000314,2023-02-15,Wireless Charger,Accessories,117.57,3,West,Small Business
+T0000315,2023-03-22,SmartWatch S,Wearables,4342.56,16,Central,Consumer
+T0000316,2023-04-01,Laptop L15,Computers,9603.99,9,North,Enterprise
+T0000317,2023-05-08,Desk Lamp,Home,99.98,2,South,Small Business
+T0000318,2023-06-15,Office Chair,Furniture,3313.35,15,East,Consumer
+T0000319,2023-07-22,Cloud Storage 1TB,Services,720.72,8,West,Enterprise
+T0000320,2023-08-01,Analytics Pro,Software,10198.98,1,Central,Small Business
+T0000321,2023-09-08,AlphaPhone X,Electronics,12640.18,14,North,Consumer
+T0000322,2023-10-15,AlphaPad Pro,Electronics,6503.49,7,South,Enterprise
+T0000323,2023-11-22,Cable Plus,Accessories,415.79,20,East,Small Business
+T0000324,2023-12-01,Wireless Charger,Accessories,597.85,13,West,Consumer
+T0000325,2024-01-08,SmartWatch S,Wearables,1419.30,6,Central,Enterprise
+T0000326,2024-02-15,Laptop L15,Computers,24147.86,19,North,Small Business
+T0000327,2024-03-22,Desk Lamp,Home,515.90,12,South,Consumer
+T0000328,2024-04-01,Office Chair,Furniture,965.15,5,East,Enterprise
+T0000329,2024-05-08,Cloud Storage 1TB,Services,1924.56,18,West,Small Business
+T0000330,2024-06-15,Analytics Pro,Software,96790.32,11,Central,Consumer
+T0000331,2024-07-22,AlphaPhone X,Electronics,3164.04,4,North,Enterprise
+T0000332,2024-08-01,AlphaPad Pro,Electronics,18681.30,17,South,Small Business
+T0000333,2024-09-08,Cable Plus,Accessories,179.91,10,East,Consumer
+T0000334,2024-10-15,Wireless Charger,Accessories,121.17,3,West,Enterprise
+T0000335,2024-11-22,SmartWatch S,Wearables,4462.08,16,Central,Small Business
+T0000336,2024-12-01,Laptop L15,Computers,9927.72,9,North,Consumer
+T0000337,2023-01-08,Desk Lamp,Home,102.98,2,South,Enterprise
+T0000338,2023-02-15,Office Chair,Furniture,3402.90,15,East,Small Business
+T0000339,2023-03-22,Cloud Storage 1TB,Services,744.48,8,West,Consumer
+T0000340,2023-04-01,Analytics Pro,Software,10498.95,1,Central,Enterprise
+T0000341,2023-05-08,AlphaPhone X,Electronics,9508.10,14,North,Small Business
+T0000342,2023-06-15,AlphaPad Pro,Electronics,6713.28,7,South,Consumer
+T0000343,2023-07-22,Cable Plus,Accessories,427.79,20,East,Enterprise
+T0000344,2023-08-01,Wireless Charger,Accessories,452.29,13,West,Small Business
+T0000345,2023-09-08,SmartWatch S,Wearables,1464.12,6,Central,Consumer
+T0000346,2023-10-15,Laptop L15,Computers,24831.29,19,North,Enterprise
+T0000347,2023-11-22,Desk Lamp,Home,533.89,12,South,Small Business
+T0000348,2023-12-01,Office Chair,Furniture,995.00,5,East,Consumer
+T0000349,2024-01-08,Cloud Storage 1TB,Services,1978.02,18,West,Enterprise
+T0000350,2024-02-15,Analytics Pro,Software,100089.99,11,Central,Small Business
+T0000351,2024-03-22,AlphaPhone X,Electronics,3259.92,4,North,Consumer
+T0000352,2024-04-01,AlphaPad Pro,Electronics,19190.79,17,South,Enterprise
+T0000353,2024-05-08,Cable Plus,Accessories,185.91,10,East,Small Business
+T0000354,2024-06-15,Wireless Charger,Accessories,124.77,3,West,Consumer
+T0000355,2024-07-22,SmartWatch S,Wearables,4581.60,16,Central,Enterprise
+T0000356,2024-08-01,Laptop L15,Computers,10251.45,9,North,Small Business
+T0000357,2024-09-08,Desk Lamp,Home,105.98,2,South,Consumer
+T0000358,2024-10-15,Office Chair,Furniture,2567.10,15,East,Enterprise
+T0000359,2024-11-22,Cloud Storage 1TB,Services,768.24,8,West,Small Business
+T0000360,2024-12-01,Analytics Pro,Software,10798.92,1,Central,Consumer
+T0000361,2023-01-08,AlphaPhone X,Electronics,9843.68,14,North,Enterprise
+T0000362,2023-02-15,AlphaPad Pro,Electronics,6923.07,7,South,Small Business
+T0000363,2023-03-22,Cable Plus,Accessories,439.78,20,East,Consumer
+T0000364,2023-04-01,Wireless Charger,Accessories,467.88,13,West,Enterprise
+T0000365,2023-05-08,SmartWatch S,Wearables,1508.94,6,Central,Small Business
+T0000366,2023-06-15,Laptop L15,Computers,25514.72,19,North,Consumer
+T0000367,2023-07-22,Desk Lamp,Home,551.89,12,South,Enterprise
+T0000368,2023-08-01,Office Chair,Furniture,1024.85,5,East,Small Business
+T0000369,2023-09-08,Cloud Storage 1TB,Services,2031.48,18,West,Consumer
+T0000370,2023-10-15,Analytics Pro,Software,103389.66,11,Central,Enterprise
+T0000371,2023-11-22,AlphaPhone X,Electronics,3355.80,4,North,Small Business
+T0000372,2023-12-01,AlphaPad Pro,Electronics,14435.55,17,South,Consumer
+T0000373,2024-01-08,Cable Plus,Accessories,191.90,10,East,Enterprise
+T0000374,2024-02-15,Wireless Charger,Accessories,128.37,3,West,Small Business
+T0000375,2024-03-22,SmartWatch S,Wearables,3466.08,16,Central,Consumer
+T0000376,2024-04-01,Laptop L15,Computers,10575.18,9,North,Enterprise
+T0000377,2024-05-08,Desk Lamp,Home,108.98,2,South,Small Business
+T0000378,2024-06-15,Office Chair,Furniture,2656.65,15,East,Consumer
+T0000379,2024-07-22,Cloud Storage 1TB,Services,792.00,8,West,Enterprise
+T0000380,2024-08-01,Analytics Pro,Software,11098.89,1,Central,Small Business
+T0000381,2024-09-08,AlphaPhone X,Electronics,10179.26,14,North,Consumer
+T0000382,2024-10-15,AlphaPad Pro,Electronics,7132.86,7,South,Enterprise
+T0000383,2024-11-22,Cable Plus,Accessories,451.77,20,East,Small Business
+T0000384,2024-12-01,Wireless Charger,Accessories,483.48,13,West,Consumer
+T0000385,2023-01-08,SmartWatch S,Wearables,1553.76,6,Central,Enterprise
+T0000386,2023-02-15,Laptop L15,Computers,26198.15,19,North,Small Business
+T0000387,2023-03-22,Desk Lamp,Home,569.89,12,South,Consumer
+T0000388,2023-04-01,Office Chair,Furniture,1054.70,5,East,Enterprise
+T0000389,2023-05-08,Cloud Storage 1TB,Services,1532.52,18,West,Small Business
+T0000390,2023-06-15,Analytics Pro,Software,106689.33,11,Central,Consumer
+T0000391,2023-07-22,AlphaPhone X,Electronics,3451.68,4,North,Enterprise
+T0000392,2023-08-01,AlphaPad Pro,Electronics,14945.04,17,South,Small Business
+T0000393,2023-09-08,Cable Plus,Accessories,197.90,10,East,Consumer
+T0000394,2023-10-15,Wireless Charger,Accessories,131.97,3,West,Enterprise
+T0000395,2023-11-22,SmartWatch S,Wearables,3585.60,16,Central,Small Business
+T0000396,2023-12-01,Laptop L15,Computers,10898.91,9,North,Consumer
+T0000397,2024-01-08,Desk Lamp,Home,111.98,2,South,Enterprise
+T0000398,2024-02-15,Office Chair,Furniture,2746.20,15,East,Small Business
+T0000399,2024-03-22,Cloud Storage 1TB,Services,815.76,8,West,Consumer
+T0000400,2024-04-01,Analytics Pro,Software,11398.86,1,Central,Enterprise
+T0000401,2024-05-08,AlphaPhone X,Electronics,10514.84,14,North,Small Business
+T0000402,2024-06-15,AlphaPad Pro,Electronics,7342.65,7,South,Consumer
+T0000403,2024-07-22,Cable Plus,Accessories,339.83,20,East,Enterprise
+T0000404,2024-08-01,Wireless Charger,Accessories,499.08,13,West,Small Business
+T0000405,2024-09-08,SmartWatch S,Wearables,1598.58,6,Central,Consumer
+T0000406,2024-10-15,Laptop L15,Computers,19819.47,19,North,Enterprise
+T0000407,2024-11-22,Desk Lamp,Home,587.88,12,South,Small Business
+T0000408,2024-12-01,Office Chair,Furniture,1084.55,5,East,Consumer
+T0000409,2023-01-08,Cloud Storage 1TB,Services,1585.98,18,West,Enterprise
+T0000410,2023-02-15,Analytics Pro,Software,109989.00,11,Central,Small Business
+T0000411,2023-03-22,AlphaPhone X,Electronics,3547.56,4,North,Consumer
+T0000412,2023-04-01,AlphaPad Pro,Electronics,15454.53,17,South,Enterprise
+T0000413,2023-05-08,Cable Plus,Accessories,203.90,10,East,Small Business
+T0000414,2023-06-15,Wireless Charger,Accessories,135.57,3,West,Consumer
+T0000415,2023-07-22,SmartWatch S,Wearables,3705.12,16,Central,Enterprise
+T0000416,2023-08-01,Laptop L15,Computers,11222.64,9,North,Small Business
+T0000417,2023-09-08,Desk Lamp,Home,114.98,2,South,Consumer
+T0000418,2023-10-15,Office Chair,Furniture,2835.75,15,East,Enterprise
+T0000419,2023-11-22,Cloud Storage 1TB,Services,839.52,8,West,Small Business
+T0000420,2023-12-01,Analytics Pro,Software,8599.14,1,Central,Consumer
+T0000421,2024-01-08,AlphaPhone X,Electronics,10850.42,14,North,Enterprise
+T0000422,2024-02-15,AlphaPad Pro,Electronics,7552.44,7,South,Small Business
+T0000423,2024-03-22,Cable Plus,Accessories,351.82,20,East,Consumer
+T0000424,2024-04-01,Wireless Charger,Accessories,514.67,13,West,Enterprise
+T0000425,2024-05-08,SmartWatch S,Wearables,1643.40,6,Central,Small Business
+T0000426,2024-06-15,Laptop L15,Computers,20502.90,19,North,Consumer
+T0000427,2024-07-22,Desk Lamp,Home,605.88,12,South,Enterprise
+T0000428,2024-08-01,Office Chair,Furniture,1114.40,5,East,Small Business
+T0000429,2024-09-08,Cloud Storage 1TB,Services,1639.44,18,West,Consumer
+T0000430,2024-10-15,Analytics Pro,Software,113288.67,11,Central,Enterprise
+T0000431,2024-11-22,AlphaPhone X,Electronics,3643.44,4,North,Small Business
+T0000432,2024-12-01,AlphaPad Pro,Electronics,15964.02,17,South,Consumer
+T0000433,2023-01-08,Cable Plus,Accessories,209.89,10,East,Enterprise
+T0000434,2023-02-15,Wireless Charger,Accessories,101.97,3,West,Small Business
+T0000435,2023-03-22,SmartWatch S,Wearables,3824.64,16,Central,Consumer
+T0000436,2023-04-01,Laptop L15,Computers,11546.37,9,North,Enterprise
+T0000437,2023-05-08,Desk Lamp,Home,86.98,2,South,Small Business
+T0000438,2023-06-15,Office Chair,Furniture,2925.30,15,East,Consumer
+T0000439,2023-07-22,Cloud Storage 1TB,Services,863.28,8,West,Enterprise
+T0000440,2023-08-01,Analytics Pro,Software,8899.11,1,Central,Small Business
+T0000441,2023-09-08,AlphaPhone X,Electronics,11186.00,14,North,Consumer
+T0000442,2023-10-15,AlphaPad Pro,Electronics,7762.23,7,South,Enterprise
+T0000443,2023-11-22,Cable Plus,Accessories,363.82,20,East,Small Business
+T0000444,2023-12-01,Wireless Charger,Accessories,530.27,13,West,Consumer
+T0000445,2024-01-08,SmartWatch S,Wearables,1688.22,6,Central,Enterprise
+T0000446,2024-02-15,Laptop L15,Computers,21186.33,19,North,Small Business
+T0000447,2024-03-22,Desk Lamp,Home,623.88,12,South,Consumer
+T0000448,2024-04-01,Office Chair,Furniture,1144.25,5,East,Enterprise
+T0000449,2024-05-08,Cloud Storage 1TB,Services,1692.90,18,West,Small Business
+T0000450,2024-06-15,Analytics Pro,Software,116588.34,11,Central,Consumer
+T0000451,2024-07-22,AlphaPhone X,Electronics,2748.56,4,North,Enterprise
+T0000452,2024-08-01,AlphaPad Pro,Electronics,16473.51,17,South,Small Business
+T0000453,2024-09-08,Cable Plus,Accessories,215.89,10,East,Consumer
+T0000454,2024-10-15,Wireless Charger,Accessories,105.57,3,West,Enterprise
+T0000455,2024-11-22,SmartWatch S,Wearables,3944.16,16,Central,Small Business
+T0000456,2024-12-01,Laptop L15,Computers,11870.10,9,North,Consumer
+T0000457,2023-01-08,Desk Lamp,Home,89.98,2,South,Enterprise
+T0000458,2023-02-15,Office Chair,Furniture,3014.85,15,East,Small Business
+T0000459,2023-03-22,Cloud Storage 1TB,Services,887.04,8,West,Consumer
+T0000460,2023-04-01,Analytics Pro,Software,9199.08,1,Central,Enterprise
+T0000461,2023-05-08,AlphaPhone X,Electronics,11521.58,14,North,Small Business
+T0000462,2023-06-15,AlphaPad Pro,Electronics,7972.02,7,South,Consumer
+T0000463,2023-07-22,Cable Plus,Accessories,375.81,20,East,Enterprise
+T0000464,2023-08-01,Wireless Charger,Accessories,545.86,13,West,Small Business
+T0000465,2023-09-08,SmartWatch S,Wearables,1269.90,6,Central,Consumer
+T0000466,2023-10-15,Laptop L15,Computers,21869.76,19,North,Enterprise
+T0000467,2023-11-22,Desk Lamp,Home,641.87,12,South,Small Business
+T0000468,2023-12-01,Office Chair,Furniture,865.65,5,East,Consumer
+T0000469,2024-01-08,Cloud Storage 1TB,Services,1746.36,18,West,Enterprise
+T0000470,2024-02-15,Analytics Pro,Software,119888.01,11,Central,Small Business
+T0000471,2024-03-22,AlphaPhone X,Electronics,2844.44,4,North,Consumer
+T0000472,2024-04-01,AlphaPad Pro,Electronics,16983.00,17,South,Enterprise
+T0000473,2024-05-08,Cable Plus,Accessories,221.89,10,East,Small Business
+T0000474,2024-06-15,Wireless Charger,Accessories,109.17,3,West,Consumer
+T0000475,2024-07-22,SmartWatch S,Wearables,4063.68,16,Central,Enterprise
+T0000476,2024-08-01,Laptop L15,Computers,12193.83,9,North,Small Business
+T0000477,2024-09-08,Desk Lamp,Home,92.98,2,South,Consumer
+T0000478,2024-10-15,Office Chair,Furniture,3104.40,15,East,Enterprise
+T0000479,2024-11-22,Cloud Storage 1TB,Services,910.80,8,West,Small Business
+T0000480,2024-12-01,Analytics Pro,Software,9499.05,1,Central,Consumer
+T0000481,2023-01-08,AlphaPhone X,Electronics,11857.16,14,North,Enterprise
+T0000482,2023-02-15,AlphaPad Pro,Electronics,6013.98,7,South,Small Business
+T0000483,2023-03-22,Cable Plus,Accessories,387.81,20,East,Consumer
+T0000484,2023-04-01,Wireless Charger,Accessories,561.46,13,West,Enterprise
+T0000485,2023-05-08,SmartWatch S,Wearables,1314.72,6,Central,Small Business
+T0000486,2023-06-15,Laptop L15,Computers,22553.19,19,North,Consumer
+T0000487,2023-07-22,Desk Lamp,Home,659.87,12,South,Enterprise
+T0000488,2023-08-01,Office Chair,Furniture,895.50,5,East,Small Business
+T0000489,2023-09-08,Cloud Storage 1TB,Services,1799.82,18,West,Consumer
+T0000490,2023-10-15,Analytics Pro,Software,123187.68,11,Central,Enterprise
+T0000491,2023-11-22,AlphaPhone X,Electronics,2940.32,4,North,Small Business
+T0000492,2023-12-01,AlphaPad Pro,Electronics,17492.49,17,South,Consumer
+T0000493,2024-01-08,Cable Plus,Accessories,227.89,10,East,Enterprise
+T0000494,2024-02-15,Wireless Charger,Accessories,112.77,3,West,Small Business
+T0000495,2024-03-22,SmartWatch S,Wearables,4183.20,16,Central,Consumer
+T0000496,2024-04-01,Laptop L15,Computers,9172.35,9,North,Enterprise
+T0000497,2024-05-08,Desk Lamp,Home,95.98,2,South,Small Business
+T0000498,2024-06-15,Office Chair,Furniture,3193.95,15,East,Consumer
+T0000499,2024-07-22,Cloud Storage 1TB,Services,689.04,8,West,Enterprise
+T0000500,2024-08-01,Analytics Pro,Software,9799.02,1,Central,Small Business
+T0000501,2024-09-08,AlphaPhone X,Electronics,12192.74,14,North,Consumer
+T0000502,2024-10-15,AlphaPad Pro,Electronics,6223.77,7,South,Enterprise
+T0000503,2024-11-22,Cable Plus,Accessories,399.80,20,East,Small Business
+T0000504,2024-12-01,Wireless Charger,Accessories,577.06,13,West,Consumer
+T0000505,2023-01-08,SmartWatch S,Wearables,1359.54,6,Central,Enterprise
+T0000506,2023-02-15,Laptop L15,Computers,23236.62,19,North,Small Business
+T0000507,2023-03-22,Desk Lamp,Home,677.86,12,South,Consumer
+T0000508,2023-04-01,Office Chair,Furniture,925.35,5,East,Enterprise
+T0000509,2023-05-08,Cloud Storage 1TB,Services,1853.28,18,West,Small Business
+T0000510,2023-06-15,Analytics Pro,Software,126487.35,11,Central,Consumer
+T0000511,2023-07-22,AlphaPhone X,Electronics,3036.20,4,North,Enterprise
+T0000512,2023-08-01,AlphaPad Pro,Electronics,18001.98,17,South,Small Business
+T0000513,2023-09-08,Cable Plus,Accessories,171.91,10,East,Consumer
+T0000514,2023-10-15,Wireless Charger,Accessories,116.37,3,West,Enterprise
+T0000515,2023-11-22,SmartWatch S,Wearables,4302.72,16,Central,Small Business
+T0000516,2023-12-01,Laptop L15,Computers,9496.08,9,North,Consumer
+T0000517,2024-01-08,Desk Lamp,Home,98.98,2,South,Enterprise
+T0000518,2024-02-15,Office Chair,Furniture,3283.50,15,East,Small Business
+T0000519,2024-03-22,Cloud Storage 1TB,Services,712.80,8,West,Consumer
+T0000520,2024-04-01,Analytics Pro,Software,10098.99,1,Central,Enterprise
+T0000521,2024-05-08,AlphaPhone X,Electronics,12528.32,14,North,Small Business
+T0000522,2024-06-15,AlphaPad Pro,Electronics,6433.56,7,South,Consumer
+T0000523,2024-07-22,Cable Plus,Accessories,411.79,20,East,Enterprise
+T0000524,2024-08-01,Wireless Charger,Accessories,592.65,13,West,Small Business
+T0000525,2024-09-08,SmartWatch S,Wearables,1404.36,6,Central,Consumer
+T0000526,2024-10-15,Laptop L15,Computers,23920.05,19,North,Enterprise
+T0000527,2024-11-22,Desk Lamp,Home,509.90,12,South,Small Business
+T0000528,2024-12-01,Office Chair,Furniture,955.20,5,East,Consumer
+T0000529,2023-01-08,Cloud Storage 1TB,Services,1906.74,18,West,Enterprise
+T0000530,2023-02-15,Analytics Pro,Software,95690.43,11,Central,Small Business
+T0000531,2023-03-22,AlphaPhone X,Electronics,3132.08,4,North,Consumer
+T0000532,2023-04-01,AlphaPad Pro,Electronics,18511.47,17,South,Enterprise
+T0000533,2023-05-08,Cable Plus,Accessories,177.91,10,East,Small Business
+T0000534,2023-06-15,Wireless Charger,Accessories,119.97,3,West,Consumer
+T0000535,2023-07-22,SmartWatch S,Wearables,4422.24,16,Central,Enterprise
+T0000536,2023-08-01,Laptop L15,Computers,9819.81,9,North,Small Business
+T0000537,2023-09-08,Desk Lamp,Home,101.98,2,South,Consumer
+T0000538,2023-10-15,Office Chair,Furniture,3373.05,15,East,Enterprise
+T0000539,2023-11-22,Cloud Storage 1TB,Services,736.56,8,West,Small Business
+T0000540,2023-12-01,Analytics Pro,Software,10398.96,1,Central,Consumer
+T0000541,2024-01-08,AlphaPhone X,Electronics,12863.90,14,North,Enterprise
+T0000542,2024-02-15,AlphaPad Pro,Electronics,6643.35,7,South,Small Business
+T0000543,2024-03-22,Cable Plus,Accessories,423.79,20,East,Consumer
+T0000544,2024-04-01,Wireless Charger,Accessories,447.09,13,West,Enterprise
+T0000545,2024-05-08,SmartWatch S,Wearables,1449.18,6,Central,Small Business
+T0000546,2024-06-15,Laptop L15,Computers,24603.48,19,North,Consumer
+T0000547,2024-07-22,Desk Lamp,Home,527.89,12,South,Enterprise
+T0000548,2024-08-01,Office Chair,Furniture,985.05,5,East,Small Business
+T0000549,2024-09-08,Cloud Storage 1TB,Services,1960.20,18,West,Consumer
+T0000550,2024-10-15,Analytics Pro,Software,98990.10,11,Central,Enterprise
+T0000551,2024-11-22,AlphaPhone X,Electronics,3227.96,4,North,Small Business
+T0000552,2024-12-01,AlphaPad Pro,Electronics,19020.96,17,South,Consumer
+T0000553,2023-01-08,Cable Plus,Accessories,183.91,10,East,Enterprise
+T0000554,2023-02-15,Wireless Charger,Accessories,123.57,3,West,Small Business
+T0000555,2023-03-22,SmartWatch S,Wearables,4541.76,16,Central,Consumer
+T0000556,2023-04-01,Laptop L15,Computers,10143.54,9,North,Enterprise
+T0000557,2023-05-08,Desk Lamp,Home,104.98,2,South,Small Business
+T0000558,2023-06-15,Office Chair,Furniture,2537.25,15,East,Consumer
+T0000559,2023-07-22,Cloud Storage 1TB,Services,760.32,8,West,Enterprise
+T0000560,2023-08-01,Analytics Pro,Software,10698.93,1,Central,Small Business
+T0000561,2023-09-08,AlphaPhone X,Electronics,9731.82,14,North,Consumer
+T0000562,2023-10-15,AlphaPad Pro,Electronics,6853.14,7,South,Enterprise
+T0000563,2023-11-22,Cable Plus,Accessories,435.78,20,East,Small Business
+T0000564,2023-12-01,Wireless Charger,Accessories,462.68,13,West,Consumer
+T0000565,2024-01-08,SmartWatch S,Wearables,1494.00,6,Central,Enterprise
+T0000566,2024-02-15,Laptop L15,Computers,25286.91,19,North,Small Business
+T0000567,2024-03-22,Desk Lamp,Home,545.89,12,South,Consumer
+T0000568,2024-04-01,Office Chair,Furniture,1014.90,5,East,Enterprise
+T0000569,2024-05-08,Cloud Storage 1TB,Services,2013.66,18,West,Small Business
+T0000570,2024-06-15,Analytics Pro,Software,102289.77,11,Central,Consumer
+T0000571,2024-07-22,AlphaPhone X,Electronics,3323.84,4,North,Enterprise
+T0000572,2024-08-01,AlphaPad Pro,Electronics,19530.45,17,South,Small Business
+T0000573,2024-09-08,Cable Plus,Accessories,189.90,10,East,Consumer
+T0000574,2024-10-15,Wireless Charger,Accessories,127.17,3,West,Enterprise
+T0000575,2024-11-22,SmartWatch S,Wearables,3426.24,16,Central,Small Business
+T0000576,2024-12-01,Laptop L15,Computers,10467.27,9,North,Consumer
+T0000577,2023-01-08,Desk Lamp,Home,107.98,2,South,Enterprise
+T0000578,2023-02-15,Office Chair,Furniture,2626.80,15,East,Small Business
+T0000579,2023-03-22,Cloud Storage 1TB,Services,784.08,8,West,Consumer
+T0000580,2023-04-01,Analytics Pro,Software,10998.90,1,Central,Enterprise
+T0000581,2023-05-08,AlphaPhone X,Electronics,10067.40,14,North,Small Business
+T0000582,2023-06-15,AlphaPad Pro,Electronics,7062.93,7,South,Consumer
+T0000583,2023-07-22,Cable Plus,Accessories,447.78,20,East,Enterprise
+T0000584,2023-08-01,Wireless Charger,Accessories,478.28,13,West,Small Business
+T0000585,2023-09-08,SmartWatch S,Wearables,1538.82,6,Central,Consumer
+T0000586,2023-10-15,Laptop L15,Computers,25970.34,19,North,Enterprise
+T0000587,2023-11-22,Desk Lamp,Home,563.89,12,South,Small Business
+T0000588,2023-12-01,Office Chair,Furniture,1044.75,5,East,Consumer
+T0000589,2024-01-08,Cloud Storage 1TB,Services,1514.70,18,West,Enterprise
+T0000590,2024-02-15,Analytics Pro,Software,105589.44,11,Central,Small Business
+T0000591,2024-03-22,AlphaPhone X,Electronics,3419.72,4,North,Consumer
+T0000592,2024-04-01,AlphaPad Pro,Electronics,14775.21,17,South,Enterprise
+T0000593,2024-05-08,Cable Plus,Accessories,195.90,10,East,Small Business
+T0000594,2024-06-15,Wireless Charger,Accessories,130.77,3,West,Consumer
+T0000595,2024-07-22,SmartWatch S,Wearables,3545.76,16,Central,Enterprise
+T0000596,2024-08-01,Laptop L15,Computers,10791.00,9,North,Small Business
+T0000597,2024-09-08,Desk Lamp,Home,110.98,2,South,Consumer
+T0000598,2024-10-15,Office Chair,Furniture,2716.35,15,East,Enterprise
+T0000599,2024-11-22,Cloud Storage 1TB,Services,807.84,8,West,Small Business
+T0000600,2024-12-01,Analytics Pro,Software,11298.87,1,Central,Consumer
+T0000601,2023-01-08,AlphaPhone X,Electronics,10402.98,14,North,Enterprise
+T0000602,2023-02-15,AlphaPad Pro,Electronics,7272.72,7,South,Small Business
+T0000603,2023-03-22,Cable Plus,Accessories,459.77,20,East,Consumer
+T0000604,2023-04-01,Wireless Charger,Accessories,493.88,13,West,Enterprise
+T0000605,2023-05-08,SmartWatch S,Wearables,1583.64,6,Central,Small Business
+T0000606,2023-06-15,Laptop L15,Computers,19591.66,19,North,Consumer
+T0000607,2023-07-22,Desk Lamp,Home,581.88,12,South,Enterprise
+T0000608,2023-08-01,Office Chair,Furniture,1074.60,5,East,Small Business
+T0000609,2023-09-08,Cloud Storage 1TB,Services,1568.16,18,West,Consumer
+T0000610,2023-10-15,Analytics Pro,Software,108889.11,11,Central,Enterprise
+T0000611,2023-11-22,AlphaPhone X,Electronics,3515.60,4,North,Small Business
+T0000612,2023-12-01,AlphaPad Pro,Electronics,15284.70,17,South,Consumer
+T0000613,2024-01-08,Cable Plus,Accessories,201.90,10,East,Enterprise
+T0000614,2024-02-15,Wireless Charger,Accessories,134.37,3,West,Small Business
+T0000615,2024-03-22,SmartWatch S,Wearables,3665.28,16,Central,Consumer
+T0000616,2024-04-01,Laptop L15,Computers,11114.73,9,North,Enterprise
+T0000617,2024-05-08,Desk Lamp,Home,113.98,2,South,Small Business
+T0000618,2024-06-15,Office Chair,Furniture,2805.90,15,East,Consumer
+T0000619,2024-07-22,Cloud Storage 1TB,Services,831.60,8,West,Enterprise
+T0000620,2024-08-01,Analytics Pro,Software,8499.15,1,Central,Small Business
+T0000621,2024-09-08,AlphaPhone X,Electronics,10738.56,14,North,Consumer
+T0000622,2024-10-15,AlphaPad Pro,Electronics,7482.51,7,South,Enterprise
+T0000623,2024-11-22,Cable Plus,Accessories,347.83,20,East,Small Business
+T0000624,2024-12-01,Wireless Charger,Accessories,509.47,13,West,Consumer
+T0000625,2023-01-08,SmartWatch S,Wearables,1628.46,6,Central,Enterprise
+T0000626,2023-02-15,Laptop L15,Computers,20275.09,19,North,Small Business
+T0000627,2023-03-22,Desk Lamp,Home,599.88,12,South,Consumer
+T0000628,2023-04-01,Office Chair,Furniture,1104.45,5,East,Enterprise
+T0000629,2023-05-08,Cloud Storage 1TB,Services,1621.62,18,West,Small Business
+T0000630,2023-06-15,Analytics Pro,Software,112188.78,11,Central,Consumer
+T0000631,2023-07-22,AlphaPhone X,Electronics,3611.48,4,North,Enterprise
+T0000632,2023-08-01,AlphaPad Pro,Electronics,15794.19,17,South,Small Business
+T0000633,2023-09-08,Cable Plus,Accessories,207.90,10,East,Consumer
+T0000634,2023-10-15,Wireless Charger,Accessories,137.97,3,West,Enterprise
+T0000635,2023-11-22,SmartWatch S,Wearables,3784.80,16,Central,Small Business
+T0000636,2023-12-01,Laptop L15,Computers,11438.46,9,North,Consumer
+T0000637,2024-01-08,Desk Lamp,Home,85.98,2,South,Enterprise
+T0000638,2024-02-15,Office Chair,Furniture,2895.45,15,East,Small Business
+T0000639,2024-03-22,Cloud Storage 1TB,Services,855.36,8,West,Consumer
+T0000640,2024-04-01,Analytics Pro,Software,8799.12,1,Central,Enterprise
+T0000641,2024-05-08,AlphaPhone X,Electronics,11074.14,14,North,Small Business
+T0000642,2024-06-15,AlphaPad Pro,Electronics,7692.30,7,South,Consumer
+T0000643,2024-07-22,Cable Plus,Accessories,359.82,20,East,Enterprise
+T0000644,2024-08-01,Wireless Charger,Accessories,525.07,13,West,Small Business
+T0000645,2024-09-08,SmartWatch S,Wearables,1673.28,6,Central,Consumer
+T0000646,2024-10-15,Laptop L15,Computers,20958.52,19,North,Enterprise
+T0000647,2024-11-22,Desk Lamp,Home,617.88,12,South,Small Business
+T0000648,2024-12-01,Office Chair,Furniture,1134.30,5,East,Consumer
+T0000649,2023-01-08,Cloud Storage 1TB,Services,1675.08,18,West,Enterprise
+T0000650,2023-02-15,Analytics Pro,Software,115488.45,11,Central,Small Business
+T0000651,2023-03-22,AlphaPhone X,Electronics,2716.60,4,North,Consumer
+T0000652,2023-04-01,AlphaPad Pro,Electronics,16303.68,17,South,Enterprise
+T0000653,2023-05-08,Cable Plus,Accessories,213.89,10,East,Small Business
+T0000654,2023-06-15,Wireless Charger,Accessories,104.37,3,West,Consumer
+T0000655,2023-07-22,SmartWatch S,Wearables,3904.32,16,Central,Enterprise
+T0000656,2023-08-01,Laptop L15,Computers,11762.19,9,North,Small Business
+T0000657,2023-09-08,Desk Lamp,Home,88.98,2,South,Consumer
+T0000658,2023-10-15,Office Chair,Furniture,2985.00,15,East,Enterprise
+T0000659,2023-11-22,Cloud Storage 1TB,Services,879.12,8,West,Small Business
+T0000660,2023-12-01,Analytics Pro,Software,9099.09,1,Central,Consumer
+T0000661,2024-01-08,AlphaPhone X,Electronics,11409.72,14,North,Enterprise
+T0000662,2024-02-15,AlphaPad Pro,Electronics,7902.09,7,South,Small Business
+T0000663,2024-03-22,Cable Plus,Accessories,371.81,20,East,Consumer
+T0000664,2024-04-01,Wireless Charger,Accessories,540.66,13,West,Enterprise
+T0000665,2024-05-08,SmartWatch S,Wearables,1718.10,6,Central,Small Business
+T0000666,2024-06-15,Laptop L15,Computers,21641.95,19,North,Consumer
+T0000667,2024-07-22,Desk Lamp,Home,635.87,12,South,Enterprise
+T0000668,2024-08-01,Office Chair,Furniture,855.70,5,East,Small Business
+T0000669,2024-09-08,Cloud Storage 1TB,Services,1728.54,18,West,Consumer
+T0000670,2024-10-15,Analytics Pro,Software,118788.12,11,Central,Enterprise
+T0000671,2024-11-22,AlphaPhone X,Electronics,2812.48,4,North,Small Business
+T0000672,2024-12-01,AlphaPad Pro,Electronics,16813.17,17,South,Consumer
+T0000673,2023-01-08,Cable Plus,Accessories,219.89,10,East,Enterprise
+T0000674,2023-02-15,Wireless Charger,Accessories,107.97,3,West,Small Business
+T0000675,2023-03-22,SmartWatch S,Wearables,4023.84,16,Central,Consumer
+T0000676,2023-04-01,Laptop L15,Computers,12085.92,9,North,Enterprise
+T0000677,2023-05-08,Desk Lamp,Home,91.98,2,South,Small Business
+T0000678,2023-06-15,Office Chair,Furniture,3074.55,15,East,Consumer
+T0000679,2023-07-22,Cloud Storage 1TB,Services,902.88,8,West,Enterprise
+T0000680,2023-08-01,Analytics Pro,Software,9399.06,1,Central,Small Business
+T0000681,2023-09-08,AlphaPhone X,Electronics,11745.30,14,North,Consumer
+T0000682,2023-10-15,AlphaPad Pro,Electronics,5944.05,7,South,Enterprise
+T0000683,2023-11-22,Cable Plus,Accessories,383.81,20,East,Small Business
+T0000684,2023-12-01,Wireless Charger,Accessories,556.26,13,West,Consumer
+T0000685,2024-01-08,SmartWatch S,Wearables,1299.78,6,Central,Enterprise
+T0000686,2024-02-15,Laptop L15,Computers,22325.38,19,North,Small Business
+T0000687,2024-03-22,Desk Lamp,Home,653.87,12,South,Consumer
+T0000688,2024-04-01,Office Chair,Furniture,885.55,5,East,Enterprise
+T0000689,2024-05-08,Cloud Storage 1TB,Services,1782.00,18,West,Small Business
+T0000690,2024-06-15,Analytics Pro,Software,122087.79,11,Central,Consumer
+T0000691,2024-07-22,AlphaPhone X,Electronics,2908.36,4,North,Enterprise
+T0000692,2024-08-01,AlphaPad Pro,Electronics,17322.66,17,South,Small Business
+T0000693,2024-09-08,Cable Plus,Accessories,225.89,10,East,Consumer
+T0000694,2024-10-15,Wireless Charger,Accessories,111.57,3,West,Enterprise
+T0000695,2024-11-22,SmartWatch S,Wearables,4143.36,16,Central,Small Business
+T0000696,2024-12-01,Laptop L15,Computers,12409.65,9,North,Consumer
+T0000697,2023-01-08,Desk Lamp,Home,94.98,2,South,Enterprise
+T0000698,2023-02-15,Office Chair,Furniture,3164.10,15,East,Small Business
+T0000699,2023-03-22,Cloud Storage 1TB,Services,681.12,8,West,Consumer
+T0000700,2023-04-01,Analytics Pro,Software,9699.03,1,Central,Enterprise
+T0000701,2023-05-08,AlphaPhone X,Electronics,12080.88,14,North,Small Business
+T0000702,2023-06-15,AlphaPad Pro,Electronics,6153.84,7,South,Consumer
+T0000703,2023-07-22,Cable Plus,Accessories,395.80,20,East,Enterprise
+T0000704,2023-08-01,Wireless Charger,Accessories,571.86,13,West,Small Business
+T0000705,2023-09-08,SmartWatch S,Wearables,1344.60,6,Central,Consumer
+T0000706,2023-10-15,Laptop L15,Computers,23008.81,19,North,Enterprise
+T0000707,2023-11-22,Desk Lamp,Home,671.87,12,South,Small Business
+T0000708,2023-12-01,Office Chair,Furniture,915.40,5,East,Consumer
+T0000709,2024-01-08,Cloud Storage 1TB,Services,1835.46,18,West,Enterprise
+T0000710,2024-02-15,Analytics Pro,Software,125387.46,11,Central,Small Business
+T0000711,2024-03-22,AlphaPhone X,Electronics,3004.24,4,North,Consumer
+T0000712,2024-04-01,AlphaPad Pro,Electronics,17832.15,17,South,Enterprise
+T0000713,2024-05-08,Cable Plus,Accessories,169.91,10,East,Small Business
+T0000714,2024-06-15,Wireless Charger,Accessories,115.17,3,West,Consumer
+T0000715,2024-07-22,SmartWatch S,Wearables,4262.88,16,Central,Enterprise
+T0000716,2024-08-01,Laptop L15,Computers,9388.17,9,North,Small Business
+T0000717,2024-09-08,Desk Lamp,Home,97.98,2,South,Consumer
+T0000718,2024-10-15,Office Chair,Furniture,3253.65,15,East,Enterprise
+T0000719,2024-11-22,Cloud Storage 1TB,Services,704.88,8,West,Small Business
+T0000720,2024-12-01,Analytics Pro,Software,9999.00,1,Central,Consumer
+T0000721,2023-01-08,AlphaPhone X,Electronics,12416.46,14,North,Enterprise
+T0000722,2023-02-15,AlphaPad Pro,Electronics,6363.63,7,South,Small Business
+T0000723,2023-03-22,Cable Plus,Accessories,407.80,20,East,Consumer
+T0000724,2023-04-01,Wireless Charger,Accessories,587.45,13,West,Enterprise
+T0000725,2023-05-08,SmartWatch S,Wearables,1389.42,6,Central,Small Business
+T0000726,2023-06-15,Laptop L15,Computers,23692.24,19,North,Consumer
+T0000727,2023-07-22,Desk Lamp,Home,689.86,12,South,Enterprise
+T0000728,2023-08-01,Office Chair,Furniture,945.25,5,East,Small Business
+T0000729,2023-09-08,Cloud Storage 1TB,Services,1888.92,18,West,Consumer
+T0000730,2023-10-15,Analytics Pro,Software,94590.54,11,Central,Enterprise
+T0000731,2023-11-22,AlphaPhone X,Electronics,3100.12,4,North,Small Business
+T0000732,2023-12-01,AlphaPad Pro,Electronics,18341.64,17,South,Consumer
+T0000733,2024-01-08,Cable Plus,Accessories,175.91,10,East,Enterprise
+T0000734,2024-02-15,Wireless Charger,Accessories,118.77,3,West,Small Business
+T0000735,2024-03-22,SmartWatch S,Wearables,4382.40,16,Central,Consumer
+T0000736,2024-04-01,Laptop L15,Computers,9711.90,9,North,Enterprise
+T0000737,2024-05-08,Desk Lamp,Home,100.98,2,South,Small Business
+T0000738,2024-06-15,Office Chair,Furniture,3343.20,15,East,Consumer
+T0000739,2024-07-22,Cloud Storage 1TB,Services,728.64,8,West,Enterprise
+T0000740,2024-08-01,Analytics Pro,Software,10298.97,1,Central,Small Business
+T0000741,2024-09-08,AlphaPhone X,Electronics,12752.04,14,North,Consumer
+T0000742,2024-10-15,AlphaPad Pro,Electronics,6573.42,7,South,Enterprise
+T0000743,2024-11-22,Cable Plus,Accessories,419.79,20,East,Small Business
+T0000744,2024-12-01,Wireless Charger,Accessories,441.89,13,West,Consumer
+T0000745,2023-01-08,SmartWatch S,Wearables,1434.24,6,Central,Enterprise
+T0000746,2023-02-15,Laptop L15,Computers,24375.67,19,North,Small Business
+T0000747,2023-03-22,Desk Lamp,Home,521.90,12,South,Consumer
+T0000748,2023-04-01,Office Chair,Furniture,975.10,5,East,Enterprise
+T0000749,2023-05-08,Cloud Storage 1TB,Services,1942.38,18,West,Small Business
+T0000750,2023-06-15,Analytics Pro,Software,97890.21,11,Central,Consumer
+T0000751,2023-07-22,AlphaPhone X,Electronics,3196.00,4,North,Enterprise
+T0000752,2023-08-01,AlphaPad Pro,Electronics,18851.13,17,South,Small Business
+T0000753,2023-09-08,Cable Plus,Accessories,181.91,10,East,Consumer
+T0000754,2023-10-15,Wireless Charger,Accessories,122.37,3,West,Enterprise
+T0000755,2023-11-22,SmartWatch S,Wearables,4501.92,16,Central,Small Business
+T0000756,2023-12-01,Laptop L15,Computers,10035.63,9,North,Consumer
+T0000757,2024-01-08,Desk Lamp,Home,103.98,2,South,Enterprise
+T0000758,2024-02-15,Office Chair,Furniture,3432.75,15,East,Small Business
+T0000759,2024-03-22,Cloud Storage 1TB,Services,752.40,8,West,Consumer
+T0000760,2024-04-01,Analytics Pro,Software,10598.94,1,Central,Enterprise
+T0000761,2024-05-08,AlphaPhone X,Electronics,9619.96,14,North,Small Business
+T0000762,2024-06-15,AlphaPad Pro,Electronics,6783.21,7,South,Consumer
+T0000763,2024-07-22,Cable Plus,Accessories,431.78,20,East,Enterprise
+T0000764,2024-08-01,Wireless Charger,Accessories,457.49,13,West,Small Business
+T0000765,2024-09-08,SmartWatch S,Wearables,1479.06,6,Central,Consumer
+T0000766,2024-10-15,Laptop L15,Computers,25059.10,19,North,Enterprise
+T0000767,2024-11-22,Desk Lamp,Home,539.89,12,South,Small Business
+T0000768,2024-12-01,Office Chair,Furniture,1004.95,5,East,Consumer
+T0000769,2023-01-08,Cloud Storage 1TB,Services,1995.84,18,West,Enterprise
+T0000770,2023-02-15,Analytics Pro,Software,101189.88,11,Central,Small Business
+T0000771,2023-03-22,AlphaPhone X,Electronics,3291.88,4,North,Consumer
+T0000772,2023-04-01,AlphaPad Pro,Electronics,19360.62,17,South,Enterprise
+T0000773,2023-05-08,Cable Plus,Accessories,187.91,10,East,Small Business
+T0000774,2023-06-15,Wireless Charger,Accessories,125.97,3,West,Consumer
+T0000775,2023-07-22,SmartWatch S,Wearables,3386.40,16,Central,Enterprise
+T0000776,2023-08-01,Laptop L15,Computers,10359.36,9,North,Small Business
+T0000777,2023-09-08,Desk Lamp,Home,106.98,2,South,Consumer
+T0000778,2023-10-15,Office Chair,Furniture,2596.95,15,East,Enterprise
+T0000779,2023-11-22,Cloud Storage 1TB,Services,776.16,8,West,Small Business
+T0000780,2023-12-01,Analytics Pro,Software,10898.91,1,Central,Consumer
+T0000781,2024-01-08,AlphaPhone X,Electronics,9955.54,14,North,Enterprise
+T0000782,2024-02-15,AlphaPad Pro,Electronics,6993.00,7,South,Small Business
+T0000783,2024-03-22,Cable Plus,Accessories,443.78,20,East,Consumer
+T0000784,2024-04-01,Wireless Charger,Accessories,473.08,13,West,Enterprise
+T0000785,2024-05-08,SmartWatch S,Wearables,1523.88,6,Central,Small Business
+T0000786,2024-06-15,Laptop L15,Computers,25742.53,19,North,Consumer
+T0000787,2024-07-22,Desk Lamp,Home,557.89,12,South,Enterprise
+T0000788,2024-08-01,Office Chair,Furniture,1034.80,5,East,Small Business
+T0000789,2024-09-08,Cloud Storage 1TB,Services,2049.30,18,West,Consumer
+T0000790,2024-10-15,Analytics Pro,Software,104489.55,11,Central,Enterprise
+T0000791,2024-11-22,AlphaPhone X,Electronics,3387.76,4,North,Small Business
+T0000792,2024-12-01,AlphaPad Pro,Electronics,14605.38,17,South,Consumer
+T0000793,2023-01-08,Cable Plus,Accessories,193.90,10,East,Enterprise
+T0000794,2023-02-15,Wireless Charger,Accessories,129.57,3,West,Small Business
+T0000795,2023-03-22,SmartWatch S,Wearables,3505.92,16,Central,Consumer
+T0000796,2023-04-01,Laptop L15,Computers,10683.09,9,North,Enterprise
+T0000797,2023-05-08,Desk Lamp,Home,109.98,2,South,Small Business
+T0000798,2023-06-15,Office Chair,Furniture,2686.50,15,East,Consumer
+T0000799,2023-07-22,Cloud Storage 1TB,Services,799.92,8,West,Enterprise
+T0000800,2023-08-01,Analytics Pro,Software,11198.88,1,Central,Small Business
+T0000801,2023-09-08,AlphaPhone X,Electronics,10291.12,14,North,Consumer
+T0000802,2023-10-15,AlphaPad Pro,Electronics,7202.79,7,South,Enterprise
+T0000803,2023-11-22,Cable Plus,Accessories,455.77,20,East,Small Business
+T0000804,2023-12-01,Wireless Charger,Accessories,488.68,13,West,Consumer
+T0000805,2024-01-08,SmartWatch S,Wearables,1568.70,6,Central,Enterprise
+T0000806,2024-02-15,Laptop L15,Computers,19363.85,19,North,Small Business
+T0000807,2024-03-22,Desk Lamp,Home,575.88,12,South,Consumer
+T0000808,2024-04-01,Office Chair,Furniture,1064.65,5,East,Enterprise
+T0000809,2024-05-08,Cloud Storage 1TB,Services,1550.34,18,West,Small Business
+T0000810,2024-06-15,Analytics Pro,Software,107789.22,11,Central,Consumer
+T0000811,2024-07-22,AlphaPhone X,Electronics,3483.64,4,North,Enterprise
+T0000812,2024-08-01,AlphaPad Pro,Electronics,15114.87,17,South,Small Business
+T0000813,2024-09-08,Cable Plus,Accessories,199.90,10,East,Consumer
+T0000814,2024-10-15,Wireless Charger,Accessories,133.17,3,West,Enterprise
+T0000815,2024-11-22,SmartWatch S,Wearables,3625.44,16,Central,Small Business
+T0000816,2024-12-01,Laptop L15,Computers,11006.82,9,North,Consumer
+T0000817,2023-01-08,Desk Lamp,Home,112.98,2,South,Enterprise
+T0000818,2023-02-15,Office Chair,Furniture,2776.05,15,East,Small Business
+T0000819,2023-03-22,Cloud Storage 1TB,Services,823.68,8,West,Consumer
+T0000820,2023-04-01,Analytics Pro,Software,11498.85,1,Central,Enterprise
+T0000821,2023-05-08,AlphaPhone X,Electronics,10626.70,14,North,Small Business
+T0000822,2023-06-15,AlphaPad Pro,Electronics,7412.58,7,South,Consumer
+T0000823,2023-07-22,Cable Plus,Accessories,343.83,20,East,Enterprise
+T0000824,2023-08-01,Wireless Charger,Accessories,504.27,13,West,Small Business
+T0000825,2023-09-08,SmartWatch S,Wearables,1613.52,6,Central,Consumer
+T0000826,2023-10-15,Laptop L15,Computers,20047.28,19,North,Enterprise
+T0000827,2023-11-22,Desk Lamp,Home,593.88,12,South,Small Business
+T0000828,2023-12-01,Office Chair,Furniture,1094.50,5,East,Consumer
+T0000829,2024-01-08,Cloud Storage 1TB,Services,1603.80,18,West,Enterprise
+T0000830,2024-02-15,Analytics Pro,Software,111088.89,11,Central,Small Business
+T0000831,2024-03-22,AlphaPhone X,Electronics,3579.52,4,North,Consumer
+T0000832,2024-04-01,AlphaPad Pro,Electronics,15624.36,17,South,Enterprise
+T0000833,2024-05-08,Cable Plus,Accessories,205.90,10,East,Small Business
+T0000834,2024-06-15,Wireless Charger,Accessories,136.77,3,West,Consumer
+T0000835,2024-07-22,SmartWatch S,Wearables,3744.96,16,Central,Enterprise
+T0000836,2024-08-01,Laptop L15,Computers,11330.55,9,North,Small Business
+T0000837,2024-09-08,Desk Lamp,Home,84.98,2,South,Consumer
+T0000838,2024-10-15,Office Chair,Furniture,2865.60,15,East,Enterprise
+T0000839,2024-11-22,Cloud Storage 1TB,Services,847.44,8,West,Small Business
+T0000840,2024-12-01,Analytics Pro,Software,8699.13,1,Central,Consumer
+T0000841,2023-01-08,AlphaPhone X,Electronics,10962.28,14,North,Enterprise
+T0000842,2023-02-15,AlphaPad Pro,Electronics,7622.37,7,South,Small Business
+T0000843,2023-03-22,Cable Plus,Accessories,355.82,20,East,Consumer
+T0000844,2023-04-01,Wireless Charger,Accessories,519.87,13,West,Enterprise
+T0000845,2023-05-08,SmartWatch S,Wearables,1658.34,6,Central,Small Business
+T0000846,2023-06-15,Laptop L15,Computers,20730.71,19,North,Consumer
+T0000847,2023-07-22,Desk Lamp,Home,611.88,12,South,Enterprise
+T0000848,2023-08-01,Office Chair,Furniture,1124.35,5,East,Small Business
+T0000849,2023-09-08,Cloud Storage 1TB,Services,1657.26,18,West,Consumer
+T0000850,2023-10-15,Analytics Pro,Software,114388.56,11,Central,Enterprise
+T0000851,2023-11-22,AlphaPhone X,Electronics,3675.40,4,North,Small Business
+T0000852,2023-12-01,AlphaPad Pro,Electronics,16133.85,17,South,Consumer
+T0000853,2024-01-08,Cable Plus,Accessories,211.89,10,East,Enterprise
+T0000854,2024-02-15,Wireless Charger,Accessories,103.17,3,West,Small Business
+T0000855,2024-03-22,SmartWatch S,Wearables,3864.48,16,Central,Consumer
+T0000856,2024-04-01,Laptop L15,Computers,11654.28,9,North,Enterprise
+T0000857,2024-05-08,Desk Lamp,Home,87.98,2,South,Small Business
+T0000858,2024-06-15,Office Chair,Furniture,2955.15,15,East,Consumer
+T0000859,2024-07-22,Cloud Storage 1TB,Services,871.20,8,West,Enterprise
+T0000860,2024-08-01,Analytics Pro,Software,8999.10,1,Central,Small Business
+T0000861,2024-09-08,AlphaPhone X,Electronics,11297.86,14,North,Consumer
+T0000862,2024-10-15,AlphaPad Pro,Electronics,7832.16,7,South,Enterprise
+T0000863,2024-11-22,Cable Plus,Accessories,367.82,20,East,Small Business
+T0000864,2024-12-01,Wireless Charger,Accessories,535.47,13,West,Consumer
+T0000865,2023-01-08,SmartWatch S,Wearables,1703.16,6,Central,Enterprise
+T0000866,2023-02-15,Laptop L15,Computers,21414.14,19,North,Small Business
+T0000867,2023-03-22,Desk Lamp,Home,629.87,12,South,Consumer
+T0000868,2023-04-01,Office Chair,Furniture,845.75,5,East,Enterprise
+T0000869,2023-05-08,Cloud Storage 1TB,Services,1710.72,18,West,Small Business
+T0000870,2023-06-15,Analytics Pro,Software,117688.23,11,Central,Consumer
+T0000871,2023-07-22,AlphaPhone X,Electronics,2780.52,4,North,Enterprise
+T0000872,2023-08-01,AlphaPad Pro,Electronics,16643.34,17,South,Small Business
+T0000873,2023-09-08,Cable Plus,Accessories,217.89,10,East,Consumer
+T0000874,2023-10-15,Wireless Charger,Accessories,106.77,3,West,Enterprise
+T0000875,2023-11-22,SmartWatch S,Wearables,3984.00,16,Central,Small Business
+T0000876,2023-12-01,Laptop L15,Computers,11978.01,9,North,Consumer
+T0000877,2024-01-08,Desk Lamp,Home,90.98,2,South,Enterprise
+T0000878,2024-02-15,Office Chair,Furniture,3044.70,15,East,Small Business
+T0000879,2024-03-22,Cloud Storage 1TB,Services,894.96,8,West,Consumer
+T0000880,2024-04-01,Analytics Pro,Software,9299.07,1,Central,Enterprise
+T0000881,2024-05-08,AlphaPhone X,Electronics,11633.44,14,North,Small Business
+T0000882,2024-06-15,AlphaPad Pro,Electronics,8041.95,7,South,Consumer
+T0000883,2024-07-22,Cable Plus,Accessories,379.81,20,East,Enterprise
+T0000884,2024-08-01,Wireless Charger,Accessories,551.06,13,West,Small Business
+T0000885,2024-09-08,SmartWatch S,Wearables,1284.84,6,Central,Consumer
+T0000886,2024-10-15,Laptop L15,Computers,22097.57,19,North,Enterprise
+T0000887,2024-11-22,Desk Lamp,Home,647.87,12,South,Small Business
+T0000888,2024-12-01,Office Chair,Furniture,875.60,5,East,Consumer
+T0000889,2023-01-08,Cloud Storage 1TB,Services,1764.18,18,West,Enterprise
+T0000890,2023-02-15,Analytics Pro,Software,120987.90,11,Central,Small Business
+T0000891,2023-03-22,AlphaPhone X,Electronics,2876.40,4,North,Consumer
+T0000892,2023-04-01,AlphaPad Pro,Electronics,17152.83,17,South,Enterprise
+T0000893,2023-05-08,Cable Plus,Accessories,223.89,10,East,Small Business
+T0000894,2023-06-15,Wireless Charger,Accessories,110.37,3,West,Consumer
+T0000895,2023-07-22,SmartWatch S,Wearables,4103.52,16,Central,Enterprise
+T0000896,2023-08-01,Laptop L15,Computers,12301.74,9,North,Small Business
+T0000897,2023-09-08,Desk Lamp,Home,93.98,2,South,Consumer
+T0000898,2023-10-15,Office Chair,Furniture,3134.25,15,East,Enterprise
+T0000899,2023-11-22,Cloud Storage 1TB,Services,673.20,8,West,Small Business
+T0000900,2023-12-01,Analytics Pro,Software,9599.04,1,Central,Consumer
+T0000901,2024-01-08,AlphaPhone X,Electronics,11969.02,14,North,Enterprise
+T0000902,2024-02-15,AlphaPad Pro,Electronics,6083.91,7,South,Small Business
+T0000903,2024-03-22,Cable Plus,Accessories,391.80,20,East,Consumer
+T0000904,2024-04-01,Wireless Charger,Accessories,566.66,13,West,Enterprise
+T0000905,2024-05-08,SmartWatch S,Wearables,1329.66,6,Central,Small Business
+T0000906,2024-06-15,Laptop L15,Computers,22781.00,19,North,Consumer
+T0000907,2024-07-22,Desk Lamp,Home,665.87,12,South,Enterprise
+T0000908,2024-08-01,Office Chair,Furniture,905.45,5,East,Small Business
+T0000909,2024-09-08,Cloud Storage 1TB,Services,1817.64,18,West,Consumer
+T0000910,2024-10-15,Analytics Pro,Software,124287.57,11,Central,Enterprise
+T0000911,2024-11-22,AlphaPhone X,Electronics,2972.28,4,North,Small Business
+T0000912,2024-12-01,AlphaPad Pro,Electronics,17662.32,17,South,Consumer
+T0000913,2023-01-08,Cable Plus,Accessories,229.88,10,East,Enterprise
+T0000914,2023-02-15,Wireless Charger,Accessories,113.97,3,West,Small Business
+T0000915,2023-03-22,SmartWatch S,Wearables,4223.04,16,Central,Consumer
+T0000916,2023-04-01,Laptop L15,Computers,9280.26,9,North,Enterprise
+T0000917,2023-05-08,Desk Lamp,Home,96.98,2,South,Small Business
+T0000918,2023-06-15,Office Chair,Furniture,3223.80,15,East,Consumer
+T0000919,2023-07-22,Cloud Storage 1TB,Services,696.96,8,West,Enterprise
+T0000920,2023-08-01,Analytics Pro,Software,9899.01,1,Central,Small Business
+T0000921,2023-09-08,AlphaPhone X,Electronics,12304.60,14,North,Consumer
+T0000922,2023-10-15,AlphaPad Pro,Electronics,6293.70,7,South,Enterprise
+T0000923,2023-11-22,Cable Plus,Accessories,403.80,20,East,Small Business
+T0000924,2023-12-01,Wireless Charger,Accessories,582.25,13,West,Consumer
+T0000925,2024-01-08,SmartWatch S,Wearables,1374.48,6,Central,Enterprise
+T0000926,2024-02-15,Laptop L15,Computers,23464.43,19,North,Small Business
+T0000927,2024-03-22,Desk Lamp,Home,683.86,12,South,Consumer
+T0000928,2024-04-01,Office Chair,Furniture,935.30,5,East,Enterprise
+T0000929,2024-05-08,Cloud Storage 1TB,Services,1871.10,18,West,Small Business
+T0000930,2024-06-15,Analytics Pro,Software,93490.65,11,Central,Consumer
+T0000931,2024-07-22,AlphaPhone X,Electronics,3068.16,4,North,Enterprise
+T0000932,2024-08-01,AlphaPad Pro,Electronics,18171.81,17,South,Small Business
+T0000933,2024-09-08,Cable Plus,Accessories,173.91,10,East,Consumer
+T0000934,2024-10-15,Wireless Charger,Accessories,117.57,3,West,Enterprise
+T0000935,2024-11-22,SmartWatch S,Wearables,4342.56,16,Central,Small Business
+T0000936,2024-12-01,Laptop L15,Computers,9603.99,9,North,Consumer
+T0000937,2023-01-08,Desk Lamp,Home,99.98,2,South,Enterprise
+T0000938,2023-02-15,Office Chair,Furniture,3313.35,15,East,Small Business
+T0000939,2023-03-22,Cloud Storage 1TB,Services,720.72,8,West,Consumer
+T0000940,2023-04-01,Analytics Pro,Software,10198.98,1,Central,Enterprise
+T0000941,2023-05-08,AlphaPhone X,Electronics,12640.18,14,North,Small Business
+T0000942,2023-06-15,AlphaPad Pro,Electronics,6503.49,7,South,Consumer
+T0000943,2023-07-22,Cable Plus,Accessories,415.79,20,East,Enterprise
+T0000944,2023-08-01,Wireless Charger,Accessories,597.85,13,West,Small Business
+T0000945,2023-09-08,SmartWatch S,Wearables,1419.30,6,Central,Consumer
+T0000946,2023-10-15,Laptop L15,Computers,24147.86,19,North,Enterprise
+T0000947,2023-11-22,Desk Lamp,Home,515.90,12,South,Small Business
+T0000948,2023-12-01,Office Chair,Furniture,965.15,5,East,Consumer
+T0000949,2024-01-08,Cloud Storage 1TB,Services,1924.56,18,West,Enterprise
+T0000950,2024-02-15,Analytics Pro,Software,96790.32,11,Central,Small Business
+T0000951,2024-03-22,AlphaPhone X,Electronics,3164.04,4,North,Consumer
+T0000952,2024-04-01,AlphaPad Pro,Electronics,18681.30,17,South,Enterprise
+T0000953,2024-05-08,Cable Plus,Accessories,179.91,10,East,Small Business
+T0000954,2024-06-15,Wireless Charger,Accessories,121.17,3,West,Consumer
+T0000955,2024-07-22,SmartWatch S,Wearables,4462.08,16,Central,Enterprise
+T0000956,2024-08-01,Laptop L15,Computers,9927.72,9,North,Small Business
+T0000957,2024-09-08,Desk Lamp,Home,102.98,2,South,Consumer
+T0000958,2024-10-15,Office Chair,Furniture,3402.90,15,East,Enterprise
+T0000959,2024-11-22,Cloud Storage 1TB,Services,744.48,8,West,Small Business
+T0000960,2024-12-01,Analytics Pro,Software,10498.95,1,Central,Consumer
+T0000961,2023-01-08,AlphaPhone X,Electronics,9508.10,14,North,Enterprise
+T0000962,2023-02-15,AlphaPad Pro,Electronics,6713.28,7,South,Small Business
+T0000963,2023-03-22,Cable Plus,Accessories,427.79,20,East,Consumer
+T0000964,2023-04-01,Wireless Charger,Accessories,452.29,13,West,Enterprise
+T0000965,2023-05-08,SmartWatch S,Wearables,1464.12,6,Central,Small Business
+T0000966,2023-06-15,Laptop L15,Computers,24831.29,19,North,Consumer
+T0000967,2023-07-22,Desk Lamp,Home,533.89,12,South,Enterprise
+T0000968,2023-08-01,Office Chair,Furniture,995.00,5,East,Small Business
+T0000969,2023-09-08,Cloud Storage 1TB,Services,1978.02,18,West,Consumer
+T0000970,2023-10-15,Analytics Pro,Software,100089.99,11,Central,Enterprise
+T0000971,2023-11-22,AlphaPhone X,Electronics,3259.92,4,North,Small Business
+T0000972,2023-12-01,AlphaPad Pro,Electronics,19190.79,17,South,Consumer
+T0000973,2024-01-08,Cable Plus,Accessories,185.91,10,East,Enterprise
+T0000974,2024-02-15,Wireless Charger,Accessories,124.77,3,West,Small Business
+T0000975,2024-03-22,SmartWatch S,Wearables,4581.60,16,Central,Consumer
+T0000976,2024-04-01,Laptop L15,Computers,10251.45,9,North,Enterprise
+T0000977,2024-05-08,Desk Lamp,Home,105.98,2,South,Small Business
+T0000978,2024-06-15,Office Chair,Furniture,2567.10,15,East,Consumer
+T0000979,2024-07-22,Cloud Storage 1TB,Services,768.24,8,West,Enterprise
+T0000980,2024-08-01,Analytics Pro,Software,10798.92,1,Central,Small Business
+T0000981,2024-09-08,AlphaPhone X,Electronics,9843.68,14,North,Consumer
+T0000982,2024-10-15,AlphaPad Pro,Electronics,6923.07,7,South,Enterprise
+T0000983,2024-11-22,Cable Plus,Accessories,439.78,20,East,Small Business
+T0000984,2024-12-01,Wireless Charger,Accessories,467.88,13,West,Consumer
+T0000985,2023-01-08,SmartWatch S,Wearables,1508.94,6,Central,Enterprise
+T0000986,2023-02-15,Laptop L15,Computers,25514.72,19,North,Small Business
+T0000987,2023-03-22,Desk Lamp,Home,551.89,12,South,Consumer
+T0000988,2023-04-01,Office Chair,Furniture,1024.85,5,East,Enterprise
+T0000989,2023-05-08,Cloud Storage 1TB,Services,2031.48,18,West,Small Business
+T0000990,2023-06-15,Analytics Pro,Software,103389.66,11,Central,Consumer
+T0000991,2023-07-22,AlphaPhone X,Electronics,3355.80,4,North,Enterprise
+T0000992,2023-08-01,AlphaPad Pro,Electronics,14435.55,17,South,Small Business
+T0000993,2023-09-08,Cable Plus,Accessories,191.90,10,East,Consumer
+T0000994,2023-10-15,Wireless Charger,Accessories,128.37,3,West,Enterprise
+T0000995,2023-11-22,SmartWatch S,Wearables,3466.08,16,Central,Small Business
+T0000996,2023-12-01,Laptop L15,Computers,10575.18,9,North,Consumer
+T0000997,2024-01-08,Desk Lamp,Home,108.98,2,South,Enterprise
+T0000998,2024-02-15,Office Chair,Furniture,2656.65,15,East,Small Business
+T0000999,2024-03-22,Cloud Storage 1TB,Services,792.00,8,West,Consumer
+T0001000,2024-04-01,Analytics Pro,Software,11098.89,1,Central,Enterprise
